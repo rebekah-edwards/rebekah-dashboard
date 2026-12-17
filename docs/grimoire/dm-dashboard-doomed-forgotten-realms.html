@@ -68,6 +68,7 @@ button,input,select,textarea{font-family:var(--sans)}
 /* ---------- layout & headings ---------- */
 #main{margin-left:var(--sidebar-w);flex:1;padding:36px 48px 80px;max-width:calc(var(--sidebar-w) + 1120px)}
 .page{display:none}.page.active{display:block}
+.bible h2{font-size:1.15rem;margin:22px 0 8px}.bible h2:first-of-type{margin-top:4px}.bible hr{border:none;border-top:1px solid var(--line);margin:18px 0}.bible ul,.bible ol{margin:6px 0 10px 20px}.bible li{margin:3px 0}.bible p{margin:6px 0}.bible-table{border-collapse:collapse;width:100%;font-size:.85rem;margin:8px 0}.bible-table th,.bible-table td{border:1px solid var(--line);padding:6px 8px;text-align:left;vertical-align:top}
 h1,h2,h3,h4{font-family:var(--serif)}
 h2{font-size:2rem;font-weight:600;color:var(--text);letter-spacing:-.01em;line-height:1.15;padding-bottom:14px;margin-bottom:20px;position:relative}
 h2::after{content:'';position:absolute;left:0;bottom:0;width:44px;height:3px;background:var(--gold);border-radius:2px}
@@ -221,6 +222,7 @@ tr:hover td{background:color-mix(in srgb,var(--gold) 3%,transparent)}
 <symbol id="i-print" viewBox="0 0 24 24"><path d="M7 8V3.5h10V8"/><rect x="4" y="8" width="16" height="8" rx="2"/><path d="M7 13.5h10v7H7z"/></symbol>
 <symbol id="i-expand" viewBox="0 0 24 24"><path d="m7 5.5 5 5 5-5M7 13.5l5 5 5-5"/></symbol>
 <symbol id="i-collapse" viewBox="0 0 24 24"><path d="m7 10.5 5-5 5 5M7 18.5l5-5 5 5"/></symbol>
+<symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 6c2.5-1.8 5.5-1.8 8-.5v13c-2.5-1.3-5.5-1.3-8 .5-2.5-1.8-5.5-1.8-8-.5v-13Z"/><path d="M12 6v13"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5.5 5.5"/></symbol>
 </svg>
 <button id="menu-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
@@ -231,20 +233,21 @@ tr:hover td{background:color-mix(in srgb,var(--gold) 3%,transparent)}
 <a href="#" data-page="summary" class="active"><svg class="icon"><use href="#i-summary"/></svg> Summary</a>
 <a href="#" data-page="party"><svg class="icon"><use href="#i-party"/></svg> Party Reference</a>
 <div class="nav-divider"></div>
-<span class="nav-section-label">Tonight</span>
-<a href="#" data-page="feywild"><svg class="icon"><use href="#i-flower"/></svg> Feywild — Palace</a>
+<span class="nav-section-label">Next Session</span>
+<a href="#" data-page="tovag"><svg class="icon"><use href="#i-mountain"/></svg> Tovag — Obelisk</a>
 <a href="#" data-page="ripples"><svg class="icon"><use href="#i-ripples"/></svg> Lady of Pain Effects</a>
 <div class="nav-divider"></div>
-<span class="nav-section-label">Upcoming</span>
-<a href="#" data-page="tovag"><svg class="icon"><use href="#i-mountain"/></svg> Tovag — Obelisk</a>
-<div class="nav-divider"></div>
 <span class="nav-section-label">Campaign</span>
+<a href="#" data-page="bible"><svg class="icon"><use href="#i-book"/></svg> Campaign Bible</a>
 <a href="#" data-page="npcs"><svg class="icon"><use href="#i-book-npc"/></svg> NPC Directory</a>
 <a href="#" data-page="npcs-quick"><svg class="icon"><use href="#i-pin"/></svg> Major NPCs &amp; Factions</a>
 <a href="#" data-page="dm-secrets"><svg class="icon"><use href="#i-lock"/></svg> DM Secrets Index</a>
 <a href="#" data-page="obelisks"><svg class="icon"><use href="#i-obelisk"/></svg> Obelisks</a>
 <a href="#" data-page="encounters"><svg class="icon"><use href="#i-d20"/></svg> Random Encounters</a>
 <a href="#" data-page="timeline"><svg class="icon"><use href="#i-map"/></svg> Campaign Timeline</a>
+<div class="nav-divider"></div>
+<span class="nav-section-label">Past Arcs</span>
+<a href="#" data-page="feywild"><svg class="icon"><use href="#i-flower"/></svg> Feywild — Palace</a>
 <div class="nav-divider"></div>
 <span class="nav-section-label">Tools</span>
 <a href="#" data-page="initiative"><svg class="icon"><use href="#i-timer"/></svg> Initiative Tracker</a>
@@ -323,7 +326,7 @@ tr:hover td{background:color-mix(in srgb,var(--gold) 3%,transparent)}
 <div class="tracker">
 <div class="tracker-piece attuned"><div class="piece-num">1</div>Icewind Dale<br><small>(attuned)</small></div>
 <div class="tracker-piece unknown"><div class="piece-num">2</div>Tovag<br><small>near Kas' abandoned citadel</small></div>
-<div class="tracker-piece unknown"><div class="piece-num">3</div>Tomb of Horrors<br><small>obelisk from Tomb of Annihilation, transported here</small></div>
+<div class="tracker-piece unknown"><div class="piece-num">3</div>Tomb of Horrors<br><small>Moss-Covered Monolith, outside Acererak's tomb (Oerth)</small></div>
 <div class="tracker-piece unknown"><div class="piece-num">4</div>The Red Belvedere</div>
 <div class="tracker-piece unknown"><div class="piece-num">5</div>Ruins of Karsus’ Enclave<br><small>Netherese flying city</small></div>
 </div>
@@ -2043,6 +2046,244 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 </div>
 </div>
 
+<!-- ==================== CAMPAIGN BIBLE ==================== -->
+<div class="page" id="page-bible">
+<h2>Campaign Bible</h2>
+<div class="card bible">
+<p><em>A homebrewed "Vecna: Eve of Ruin." Living reference — last updated 12/17/26 (through Session 31, 10/10/26).</em>
+<em>Canon priority: this bible reflects <strong>actual play</strong> (Campaign Notes) over published-module text where they differ.</em></p>
+<hr />
+<h2>1. The Premise</h2>
+<p>Vecna, the Whispered One, enacted a <strong>multiversal Ritual of Remaking</strong> to rewrite reality with himself as its supreme power — performed everywhere at once. In Neverwinter's Neverdeath Graveyard, the party <strong>disrupted</strong> the ritual. They couldn't stop it, but the disruption let them (and a handful of others) keep their memories of the world <strong>"before."</strong></p>
+<p>Reality is now the <strong>Doomed Forgotten Realms</strong> — corrupted, Vecna-ascendant, the Sword Coast bled cold and hollow. Almost no one remembers it was ever different.</p>
+<p><strong>The goal:</strong> reassemble the <strong>Rod of Seven Parts</strong> and attune to <strong>five Netherese obelisks</strong> to remake the universe and undo Vecna's ritual. The Wizards Three guide this effort from Sigil.</p>
+<hr />
+<h2>2. Current Status (after Session 31, 10/10/26)</h2>
+<ul>
+<li><strong>Party level 16.</strong> Rod: <strong>5 of 7</strong> pieces. Obelisks: <strong>1 of 5</strong> attuned (Ythryn).</li>
+<li><strong>Done since the last update:</strong> Algar's phylactery destroyed and Waterdeep liberated (S25–27); the Bronte trap sprung in Silverymoon and Bronte dead (S28); the Feywild <em>Palace of Heart's Desire</em> cleared, Zybilna awake, Rod piece 5 taken (S29–31).</li>
+<li><strong>Feywild rewards:</strong> Prismeer's Hospitality (Major boon) plus all three Minor seal boons. <strong>Tib Tatterglass</strong> is now an ally.</li>
+<li><strong>Next, in this order:</strong> ① <strong>Tovag</strong> <em>Bonewhite Monolith</em> (obelisk 2; about 2 sessions; levels the party to 17) → ② <strong>Tomb of Horrors</strong> (Rod piece 6; scaled for level 17).</li>
+<li><strong>At the table now:</strong> Olaf is a <strong>Vecna spy</strong> (still hidden); Jimothy <strong>openly serves the Raven Queen</strong> and is still proving it through deeds; Zephyr has <strong>fully recovered</strong> from <em>Time Ravage</em>. The party carries Jimothy's <strong>mist talisman</strong> and only half understands why.</li>
+</ul>
+<hr />
+<h2>3. Core Mechanics &amp; House Rules</h2>
+<ul>
+<li><strong>Power of Secrets.</strong> Learning a powerful secret lets a player <strong>spend</strong> it — reveal it to the multiverse for advantage on all d20 rolls for 1 minute, then the table forgets it. One-time use; wasted if merely repeated to an NPC.</li>
+<li><strong>Vecna's Link</strong> (blessing from the interrupted ritual; Vecna is unaware of it). Advantage on Wis (Insight); cast <em>See Invisibility</em> once per long rest without a slot. Manifests subtly per each player's taste.</li>
+<li><strong>Card draws.</strong> <em>(Not used in the Tovag or Tomb of Horrors arcs.)</em> At major moments when Vecna likely grows aware of the party, a player draws a card. Most are minor; <strong>Jokers</strong> have specific outcomes (one teleports Vecna to the drawer — already triggered once by Zephyr).</li>
+<li><strong>Crevices of Dusk.</strong> Unstable rifts (originally Material↔Shadowfell) that now appear anywhere — a sign of Vecna's ongoing unmaking.</li>
+<li><strong>The Rod as compass.</strong> The Sanctum portal navigates to the next Rod piece based on the most recently attuned piece.</li>
+<li><strong>Sigil rules.</strong> No teleport/plane shift in or out; portals only.</li>
+<li><strong>The "copies" fracture.</strong> Duplicate selves exist in the doomed timeline (e.g., evil Algar); they fracture the originals' and others' memories. Tied to restoring reality via the Lady of Pain's freedom.</li>
+</ul>
+<hr />
+<h2>4. The Party</h2>
+<p><strong>Akilles</strong> — Variant Human Ranger <em>(Seth)</em>
+Born <strong>Algar Castor</strong>, prince and rightful heir to the Sword Coast. Killed his Vecna-possessed father King Aldar, knocked out and abdicated to his younger brother Aldir, then took the name Akilles and spent 30 years hunting undead near Neverwinter. Not recognized as Algar. <strong>His evil Vecna-serving duplicate was the king they killed in Waterdeep; its phylactery is destroyed</strong> and he carries the <strong>Castor Signet</strong>.
+<em>Cyre 1313:</em> while stranded on the train, <strong>Akilles himself became a zombie</strong> (not a separate double). His undead traits and hunger come back whenever he is aboard again.
+<em>Bane — Unseen Pursuer (<strong>REMOVED</strong>):</em> the shadowy follower bane has been lifted by <strong>Jimothy</strong> — Akilles is free of it. <em>(Formerly: DC 15 CON after each long rest or no rest benefit + 1 exhaustion; DC 16 WIS on initiative or −1d6 to attacks/saves for 1 min.)</em> Note: the phylactery is the doppelganger's soul — the source of that haunting — so it briefly resurfaces in the Vault of Ended Kings before being destroyed for good.</p>
+<p><strong>Marianne ("Mari")</strong> — Yuan-ti Pureblood Cleric/Wizard <em>(Nathan)</em>
+Son of a yuan-ti refugee; saved in a shipwreck by a pact between Pelor and Umberlee, making him a holy warrior of both. Trained at the <strong>Lady's College in Silverymoon</strong> under Alustriel. <strong>Wife Bronte died</strong> in the Silverymoon trap (S28), killed by her geas failsafe. <strong>Son Marion (11)</strong> is hidden with his grandfather under a scry-blocking pendant.
+<em>Items:</em> Deck of Wonder; fake ruby (DC 20 DEX or 12d8).</p>
+<p><strong>Jimothy</strong> — Tortle Cleric of Selûne <em>(Jonathan)</em>
+Desert-born; fell into Vecna's service for years, then was freed and joined the church of Selûne. <strong>Originally planned to betray the party for Vecna; the loss of Ehud turned him. He has since pledged himself to the Raven Queen and been open about it with the party — especially Zephyr, her servant. This allegiance isn't a settled, one-time switch: he's expected to prove it through ongoing quests and small acts of devotion.</strong> Brother <strong>Timothy</strong> is a Hand of Vecna (potential contact).
+<em>Items:</em> <strong>Talisman of Bleeding Veils</strong> (mist talisman from Barovia; it calls the <strong>Cyre 1313</strong>, which carries the party to Tovag, and can bridge to Citadel Cavitius only for something incredibly serious); <strong>Crown of Lies</strong>.</p>
+<p><strong>Zephyr Grimraven</strong> — Shadar-kai Paladin/Fighter <em>(Josh)</em>
+Born in Letherna (Shadowfell), bound to the <strong>Raven Queen</strong> via a pronged belt of remembrance; ~300 years old. Of the <strong>Dolindar</strong> bloodline — carries the <strong>Dolindar pendant</strong> showing the five obelisks and grants fuzzy visions of his ancestors' failed struggle to control them. Was struck by Vecna's <strong>Time Ravage</strong> (aging curse) and has <strong>since fully recovered</strong> (cured in stages by the Raven Queen). <strong>Fated to find the Sword of Kas later.</strong></p>
+<p><strong>Olaf</strong> — Human Bard <em>(Wren)</em>
+Presents as an amnesiac <strong>Ulmist Inquisition</strong> member rescued 4 years ago, introduced by Sarusanda. <strong>Secretly a spy planted by Vecna</strong>; the only party member without "before" memories — though since the Lady of Pain's freeing he's begun getting flashes of that world.
+<em>Boon — Arcane Absorber:</em> reaction to nullify a single-target spell and gain temp HP = 3× spell level; can release it as a force burst.</p>
+<p><strong>[DEAD] Ehud, the Inquisitor</strong> — Shadar-kai Warlock <em>(Wren's former PC)</em>
+Ex-thief turned demon hunter. <strong>Sacrificed his own life to free the Lady of Pain</strong>; the collapsing pocket dimension killed him for good. His death reshaped Jimothy's allegiance.</p>
+<hr />
+<h2>5. Key NPCs &amp; Factions</h2>
+<p><strong>Allies &amp; power players</strong>
+- <strong>The Wizards Three</strong> — the only others who remember "before," operating from the <strong>Sigil Sanctum</strong>. They secretly lost most of their high-level magic to the failed Wish that started all this.
+  - <strong>Alustriel Silverhand</strong> — Chosen of Mystra, one of the Seven Sisters; Sanctum host; Marianne's former teacher.
+  - <strong>Mordenkainen</strong> — directs the Rod/obelisk hunt; ongoing tension with the party (esp. Akilles).
+  - <strong>Tasha</strong> = <strong>Iggwilv</strong> = <strong>Zybilna</strong> — ruler of the Feywild <em>Palace of Heart's Desire</em>; mother of <strong>Iuz</strong>. Woken by the party in S31.
+- <strong>Tib Tatterglass</strong> — Prismeer native who sided with the party in S31.
+- <strong>Corwin Ashvale</strong> — interim ruler of liberated Waterdeep. <strong>Hamilton</strong> (a flautist, installed by Olaf) leads the city guard.
+- <strong>Starrin d'Cannith</strong> — engineer-slave who conducts the <strong>Cyre 1313</strong> forever; the Kolyarut <strong>Malthadrax</strong> is still aboard.
+- <strong>Kaelen Shadowstrike</strong> — Alustriel's husband; remembers "before"; delivered Bronte's letter to Marianne.
+- <strong>The Lady of Pain</strong> — <strong>ruler of Sigil, <em>not</em> a deity or an object of worship</strong> (distinct from the Raven Queen). Freed by the party (Ehud's sacrifice); gave Jimothy the <strong>Crown of Lies</strong>. Her return is a major blow to Vecna and seeds resistance across the multiverse. Established the <strong>Well of Silent Conviction</strong> (Vecna-proof site in Sigil's Revelation Ward).
+- <strong>The Raven Queen</strong> — the <strong>deity</strong> served by Zephyr and <strong>now Jimothy</strong>; guards her true name from Vecna; helped cure Zephyr.
+- <strong>Sarusanda Allester</strong> — <strong>Ulmist Inquisition</strong> member met in Barovia; ally. The party killed her Osybus-priest father in front of her; she returned to her work.
+- <strong>King Aldir</strong> — Akilles's brother, rightful king now sheltering at <strong>Hearthvault</strong> (Icewind Dale); memory-fractured by the duplicate's existence.
+- <strong>Recurring helpers to bring back:</strong> <strong>Umberto</strong> (Vecna scholar), <strong>Shanzezim</strong> (marid), <strong>Wibble Spindle</strong> (chaotic-evil Sigil merchant), <strong>Reginald &amp; Pibbin</strong> (gnome shopkeeper of Waterdeep's Dread Market and his young son — Reginald was briefly cast to the Astral Plane by Marianne and safely returned; the party would love to run into them again).</p>
+<p><strong>Antagonists</strong>
+- <strong>Vecna</strong> — primary antagonist; has personally appeared to Zephyr (and cast the aging curse).
+- <strong>Kas the Destroyer</strong> — Vecna's vampire ex-lieutenant; hunts the Rod/obelisks to usurp Vecna; empowers anti-Vecna cults. <strong>Cut off his left arm to Ehud at Web's Edge; escaped.</strong> <em>(Planned: stays offscreen until the endgame, where his return sows chaos.)</em>
+- <strong>Evil Algar</strong> — the Vecna-serving duplicate king; <strong>destroyed for good</strong> (phylactery unmade, S25–27).
+- <strong>Acererak</strong> — the archlich of the Tomb of Horrors on Oerth, where Rod piece 6 lies.
+- <strong>Arkhan the Cruel</strong> — dragonborn oathbreaker paladin of Tiamat who carries the <strong>Hand of Vecna</strong>; part of the Tomb of Horrors arc.
+- <strong>Priests of Osybus</strong> — memory-heretics secretly serving Kas; infiltrated Strahd's cult in Barovia.
+- <strong>Cult of Vecna</strong> — multiversal secret-harvesters fueling the Ritual; Jimothy's brother <strong>Timothy</strong> is a Hand.
+- <strong>Strahd von Zarovich</strong> — Barovia's darklord, now subservient to/afraid of Vecna.</p>
+<p><strong>Factions at a glance</strong>
+- <strong>Cult of Vecna ranks:</strong> Blood (soldiers) → <strong>Hand</strong> (enforcers of his will) → <strong>Eye</strong> (secret-gathering confidants) → <strong>Voice</strong> (rare; make binding promises for Vecna).
+- <strong>Ulmist Inquisition</strong> — opposes evil and, at times, Vecna; Sarusanda and (ostensibly) Olaf.
+- <strong>Priests of Osybus</strong> — Kas's hidden hand against Vecna.</p>
+<hr />
+<h2>6. The Rod of Seven Parts</h2>
+<p>Created to defeat Miska the Wolf-Spider; theorized by the Wizards Three to be the <strong>key</strong> that re-attunes the corrupted obelisks. Can't attune while broken. Holding a piece lets you cast its spell once per dawn.</p>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>#</th>
+<th>Spell</th>
+<th>Location</th>
+<th>Status</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>1</td>
+<td>Commune</td>
+<td>Web's Edge, Underdark (Lolth base)</td>
+<td>✅ Collected</td>
+</tr>
+<tr>
+<td>2</td>
+<td>Arcane Gate</td>
+<td>Astral Sea — wreck of the <em>Lambent Zenith</em></td>
+<td>✅ Collected</td>
+</tr>
+<tr>
+<td>3</td>
+<td>Reverse Gravity</td>
+<td>Mournland, Eberron — colossus <em>Landro</em></td>
+<td>✅ Collected</td>
+</tr>
+<tr>
+<td>4</td>
+<td>Regenerate</td>
+<td>Death House, Barovia</td>
+<td>✅ Collected</td>
+</tr>
+<tr>
+<td>5</td>
+<td>Find the Path</td>
+<td>Feywild — Palace of Heart's Desire</td>
+<td>✅ Collected (S31)</td>
+</tr>
+<tr>
+<td>6</td>
+<td>Mirage Arcane</td>
+<td><strong>Tomb of Horrors, Oerth (Greyhawk)</strong></td>
+<td>⬜ Next (after Tovag)</td>
+</tr>
+<tr>
+<td>7</td>
+<td>Simulacrum</td>
+<td>Red Belvedere casino, Avernus</td>
+<td>⬜ Pending</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>7. The Five Obelisks</h2>
+<p>Netherese <strong>planar anchors</strong> that once stabilized the boundaries between planes. Vecna corrupted them to fuel his Remaking; the reassembled Rod can re-attune them and cut him off from his power. They match the symbols on <strong>Zephyr's Dolindar pendant</strong>, and the holographic visions seen at Sigil's Well of Silent Conviction.</p>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Obelisk</th>
+<th>Location</th>
+<th>Status</th>
+<th>Clue vision</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Obsidian Monolith</td>
+<td>Ythryn, Icewind Dale</td>
+<td>🟣 <strong>Attuned</strong></td>
+<td>Falling snow frozen midair; a fallen empire</td>
+</tr>
+<tr>
+<td><strong>Bonewhite Monolith</strong></td>
+<td><strong>Tovag (Domain of Dread)</strong>, at Kas's abandoned citadel</td>
+<td>⬜ <strong>Next</strong></td>
+<td>Volcanic peaks, blood-hued sky, scorched runes</td>
+</tr>
+<tr>
+<td>Moss-Covered Monolith</td>
+<td>Outside the Tomb of Horrors, Oerth (carved with Acererak's warning)</td>
+<td>⬜ Pending</td>
+<td>Jungle under red skies; drums and weeping</td>
+</tr>
+<tr>
+<td>Gilded Monolith</td>
+<td>Red Belvedere, Avernus</td>
+<td>⬜ Pending</td>
+<td>Clattering dice, laughter from nowhere</td>
+</tr>
+<tr>
+<td>Cracked Crystal Monolith</td>
+<td>Karsus' Enclave, Netheril ruins</td>
+<td>⬜ Pending</td>
+<td>Weightlessness within two feet</td>
+</tr>
+</tbody>
+</table></div>
+<hr />
+<h2>8. Condensed Timeline (actual play)</h2>
+<ol>
+<li><strong>Rescuing the Townsfolk — Neverwinter (Ch.1).</strong> Hired by Lord Neverember (via Akilles) to rescue four captured citizens; disrupted Vecna's ritual in Neverdeath Graveyard, retaining their "before" memories. Rescued <strong>Umberto</strong> (Vecna scholar) and others; aided by the marid <strong>Shanzezim</strong>. Gained <strong>Vecna's Link</strong>.</li>
+<li><strong>The Undoing — Evernight (Ch.1).</strong> Cast through a Crevice of Dusk to Evernight; toured the <strong>Dolindar tomb</strong> (Zephyr's lineage; pendant); returned to find Neverwinter corrupted into the Doomed Forgotten Realms, with King Aldar now a ruling lich.</li>
+<li><strong>The Wizards Three — Sigil (Ch.2).</strong> Met Alustriel, Mordenkainen, Tasha (and Kaelen). Learned the Rod/obelisk plan; learned Akilles's true heritage and Jimothy's cult past.</li>
+<li><strong>Web's Edge — Underdark (Ch.2).</strong> Took <strong>Rod piece 1</strong> from a spiderdragon; <strong>Ehud severed Kas's left arm</strong>, but Kas escaped. (The "sticks in victims" stunt soured Mordenkainen on the party.)</li>
+<li><strong>Lambent Zenith — Astral Sea (Ch.3).</strong> Exposed the death slaad <strong>Ilren</strong> disguised as crew leader; Ilren <em>Plane Shifted</em> Akilles away before dying. Later recovered <strong>Rod piece 2</strong>. <em>(Players disliked the Astral Sea — avoid returning.)</em></li>
+<li><strong>Cyre 1313 / The Mourning Rail — Eberron (side quest).</strong> Akilles, stranded on the cursed train, <strong>became a zombie himself</strong>, met conductor <strong>Starrin d'Cannith</strong>, learned Eberron/Domains-of-Dread lore, and returned to Sigil.</li>
+<li><strong>The Ruined Colossus — Mournland (Ch.4).</strong> Took <strong>Rod piece 3</strong> from the colossus <em>Landro</em> with allies <strong>Kalyth</strong> and <strong>Mercy</strong> (who stayed to unite their peoples); triggered Landro's self-destruct.</li>
+<li><strong>Death House — Barovia (Ch.5).</strong> Took <strong>Rod piece 4</strong>; met <strong>Sarusanda</strong>; learned the <strong>Priests of Osybus</strong> (serving Kas) had infiltrated Strahd's cult. Jimothy accidentally killed ~30 villagers. Jimothy gained the <strong>mist talisman</strong>. The party killed Sarusanda's father.</li>
+<li><strong>The Lady of Pain's Maze — Sigil (side quest).</strong> Freed the Lady of Pain; Jimothy gained the <strong>Crown of Lies</strong>; <strong>Ehud sacrificed himself</strong> and died for good. Privately, Jimothy abandoned his planned betrayal and turned toward the <strong>Raven Queen</strong> (an allegiance he later made open to the party). Grief-stricken, Zephyr drew the <strong>Joker</strong> that teleports Vecna to him.</li>
+<li><strong>A Chance Encounter with Vecna (side quest).</strong> Vecna froze time and hit Zephyr with an <strong>aging curse</strong> (death in 30 days if uncured). <strong>Olaf</strong> introduced (the planted spy).</li>
+<li><strong>To Heal Zephyr — Revelation Ward, Sigil (side quest).</strong> Discovered the <strong>Well of Silent Conviction</strong> and the <strong>five obelisk visions</strong>; the Raven Queen lifted Zephyr's curse in stages.</li>
+<li><strong>Icewind Dale — Ythryn (Ch.6).</strong> Through Hearthvault (King Aldir's refuge), traversed the Spire of Iriolarthas, beat the demilich, and <strong>attuned obelisk 1</strong>. Kaelen handed Marianne the letter from <strong>"Bronte."</strong></li>
+<li><strong>Hawkins, Indiana (Stranger Things side quest, Call of Cthulhu rules).</strong> Confronted Vecna's Hawkins aspect (Henry Creel) and the Mind Flayer; recovered the <strong>Relic of the Stolen Flame</strong> (Vecna always knows its location). <em>(Players disliked the theming.)</em></li>
+<li><strong>Waterdeep (side quest).</strong> Infiltrated Castle Waterdeep (Jimothy as Algar via the Crown of Lies) and <strong>defeated evil Algar, Captain Voss, and wraith guards.</strong> Realized they must destroy Algar's <strong>phylactery.</strong></li>
+<li><strong>Algar's Fall &amp; the Vault of Ended Kings — Waterdeep (S25–27).</strong> Destroyed Algar's phylactery with Laeren's help; liberated Waterdeep. Corwin Ashvale governs; Hamilton leads the guard. Looted 87,000 gp plus a magic item each.</li>
+<li><strong>The Bronte Trap — Silverymoon (S28).</strong> Bronte died to her geas failsafe; Marion protected and hidden. Bronte's journals revealed her slide from grief into the cult.</li>
+<li><strong>Palace of Heart's Desire — Feywild (S29–31).</strong> Cleared the palace, won Tib to their side, beat the Hour-Frozen Knight, and woke Zybilna with gifts. Learned the <strong>Iuz secret</strong>. Took <strong>Rod piece 5</strong>, the Feywild boons, and <strong>level 16</strong>.</li>
+<li><strong>➡️ NEXT:</strong> Tovag (obelisk 2), then the Tomb of Horrors (Rod piece 6).</li>
+</ol>
+<hr />
+<h2>9. DM-Only — Secrets &amp; Open Threads</h2>
+<p><strong>Active secrets</strong>
+- <strong>Olaf is Vecna's spy</strong> (Wren knows; party doesn't). Beginning to get "before" flashes.
+- <strong>Jimothy's allegiance (now open).</strong> He has told the party — especially Zephyr — that he serves the <strong>Raven Queen</strong> now. No longer a secret, but treat it as <em>unsettled</em>: it must be earned and re-proven through ongoing quests and small acts of devotion (see Threads).
+- <strong>Bronte (resolved, S28).</strong> She was recruited through grief and bound by a Geas; she died to its failsafe. The trap was sprung because Olaf told Vecna of Marianne's wish to reconnect. The party has not traced the leak to Olaf.
+- <strong>Iuz secret</strong> (revealed by Zybilna in S31): her son Iuz unwittingly enabled Vecna's near-takeover of Sigil. <strong>Alustriel doesn't know Iuz's role.</strong>
+- <strong>Sword of Kas</strong> — fated to come to Zephyr (Josh); may turn him toward Kas unknowingly.
+- <strong>Kas's reintroduction</strong> is being saved for the <strong>final battles</strong> to sow confusion.</p>
+<p><strong>Dangling threads to mine later</strong>
+- <strong>Proving Jimothy's faith</strong> — the Raven Queen (and the party) will want his new allegiance demonstrated through deeds, not taken on his word. Good fodder for recurring side beats and small quests.
+- <strong>Relic of the Stolen Flame</strong> — Vecna always knows its location; can send agents.
+- <strong>Crown of Lies</strong> — sows paranoia (disadvantage on Insight re: trusted allies).
+- <strong>Raven Queen's true name</strong> — a secret Vecna covets.
+- <strong>Timothy</strong> (Jimothy's brother) — Hand of Vecna; possible contact in the Doomed FR.
+- <strong>Palenna Tindertoe</strong> — possibly alive, adrift in the Astral Sea.
+- <strong>Starrin d'Cannith / the Cyre 1313</strong> — the mist talisman calls the train, which reaches Tovag (the party gets off at the crimson resonance window), Cavitius, and Barovia. Akilles turns zombie again while aboard.
+- <strong>Lord of Blades</strong> (Eberron), <strong>Mind Flayer</strong> (Hawkins) — offscreen, unresolved.</p>
+<hr />
+<h2>10. Planned Future Arcs</h2>
+<ol>
+<li>~~The Vault of Ended Kings~~ — <strong>done (S25–27).</strong></li>
+<li>~~Silverymoon / The Bronte Trap~~ — <strong>done (S28).</strong></li>
+<li>~~Palace of Heart's Desire — Feywild~~ — <strong>done (S29–31).</strong></li>
+<li><strong>Tovag — Bonewhite Monolith</strong> — obelisk 2, <strong>runs next</strong> <em>(the talisman calls the Cyre 1313; Kas's abandoned citadel is the main location; Kas absent but dreaded; dark absurdist comedy alongside the horror; Dolindar reveal for Zephyr and Jimothy's faith tested; about 2 sessions; ends at level 17)</em>.</li>
+<li><strong>Tomb of Horrors — Oerth</strong> — Rod piece 6 <em>(Chapter 7 framing with the classic Tomb of Horrors rooms; full Acererak; keep the comedy; Olaf's "before" flashes)</em>. The <strong>Moss-Covered Monolith</strong> stands outside the tomb, carved with Acererak's warning. <strong>Arkhan the Cruel</strong> and the <strong>Hand of Vecna</strong> are part of this arc.</li>
+<li><strong>The Red Belvedere — Avernus</strong> — Rod piece 7 + the Gilded Monolith; deal with Windfall/Tiamat.</li>
+<li><strong>Karsus' Enclave — Netheril ruins</strong> — the final Cracked Crystal obelisk; <strong>Kas confrontation</strong> (possibly allied with Miska the Wolf-Spider); the party can claim the <strong>Sword of Kas</strong>.</li>
+<li><strong>Final Confrontation — Planar Nexus</strong> — Vecna Plane Shifts to the party; setting bleeds features of many planes; upgraded Vecna stat block.</li>
+</ol>
+<hr />
+<p><em>To keep this current: update §2 (status), §6–7 (trackers), §8 (timeline), and §9 (secrets) after each session.</em></p>
+</div>
+</div>
+
 <!-- ==================== OBELISKS ==================== -->
 <div class="page" id="page-obelisks">
 <h2>Obelisks</h2>
@@ -2064,30 +2305,30 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 </ul>
 </div>
 <div class="card">
-<h3>2. Tovag — Kas’s Abandoned Citadel</h3>
-<p><strong>Status:</strong> Unattuned. <em>Original creation.</em></p>
+<h3>2. Tovag — the Bonewhite Monolith</h3>
+<p><strong>Status:</strong> Unattuned. <strong>Up next.</strong> <em>Full prep on the 🌋 Tovag tab.</em></p>
 <ul>
-<li>Domain of Dread bordering Citadel Cavitius; mistwalkers and Kas loyalists patrol.</li>
-<li>Attunement requires siphoning power from the Sword of Kas’s wards without alerting his priests.</li>
-<li>Hooks: Jimothy’s Mist Talisman, Kas seeking to overwrite Vecna’s claim.</li>
+<li>Domain of Dread at Kas’s abandoned citadel, the main location. Citadel Cavitius is reachable but only for something incredibly serious.</li>
+<li>Getting there: Jimothy’s mist talisman calls the <strong>Cyre 1313</strong>; the party gets off at the crimson resonance window. Akilles turns zombie again while aboard.</li>
+<li>Kas is absent but dreaded. Vision: volcanic peaks, blood-hued sky, scorched runes.</li>
 </ul>
 </div>
 <div class="card">
-<h3>3. Tomb of Horrors — Stolen Obelisk</h3>
-<p><strong>Status:</strong> Unattuned.</p>
+<h3>3. Tomb of Horrors — the Moss-Covered Monolith</h3>
+<p><strong>Status:</strong> Unattuned. After Tovag, alongside Rod piece 6.</p>
 <ul>
-<li>The obelisk from <em>Tomb of Annihilation</em>, ripped from Chult and grafted into Acererak’s lair.</li>
-<li>Environment is lethal puzzle-box design; watch for soul traps and false portals.</li>
-<li>Adjust lore so the obelisk hums with Realm-wound energy—Vecna wants it for redundancy.</li>
+<li>Stands <strong>outside</strong> Acererak’s Tomb of Horrors on Oerth, carved with Acererak’s warning, rewritten as a taunt that hints at the Rod piece and the trapped souls.</li>
+<li>Vision: jungle under red skies; drums and weeping.</li>
+<li>No secret is tied to this obelisk.</li>
 </ul>
 </div>
 <div class="card">
 <h3>4. The Red Belvedere</h3>
 <p><strong>Status:</strong> Unattuned.</p>
 <ul>
-<li>Creeping gothic garden from published lore; here it bleeds into Sigil via Crevices of Dusk.</li>
-<li>NPC lever: a former ally half-consumed by the Belvedere’s roses who can guide the party at a cost.</li>
-<li>Attunement likely tied to reclaiming the Belvedere’s heartstone before the roses regenerate.</li>
+<li>The <strong>Gilded Monolith</strong>, at the Red Belvedere casino in Avernus, with Rod piece 7.</li>
+<li>Vision: clattering dice, laughter from nowhere.</li>
+<li>Planned threads: Windfall and Tiamat.</li>
 </ul>
 </div>
 <div class="card">
@@ -2868,12 +3109,13 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 </div>
 
 <div class="card highlight">
-<h4>📍 Current Status (9/18/26)</h4>
+<h4>📍 Current Status (after Session 31, 10/10/26)</h4>
 <ul>
+<li><strong>Party:</strong> level 16</li>
 <li><strong>Rod of Seven Parts:</strong> 5/7 pieces</li>
 <li><strong>Obelisks:</strong> 1 attuned (Ythryn)</li>
 <li><strong>Algar:</strong> permanently destroyed (phylactery unmade); <strong>Waterdeep liberated</strong> — Corwin Ashvale governs as interim ruler.</li>
-<li><strong>Now:</strong> inside the 🌸 <strong>Palace of Heart's Desire</strong> (Rod 5) — H1–H7 cleared, Magpie's Coin in hand, resuming mid-conversation with <strong>Tib at H8</strong>. Then 🌋 Tovag (obelisk 2).</li>
+<li><strong>Now:</strong> home from the 🌸 Feywild with Zybilna awake and Tib as an ally. Next: 🌋 <strong>Tovag</strong> (obelisk 2), then the 💀 <strong>Tomb of Horrors</strong> (Rod 6).</li>
 </ul>
 </div>
 
@@ -2904,7 +3146,7 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 
 <div class="card" style="border-left:4px solid var(--pink)">
 <h4>Side Quest — The Cyre 1313 Train (Eberron)</h4>
-<p>Akilles found himself on the cursed <em>Mourning Rail</em> in Eberron. Took on undead features. Teamed up with Skai Kor (goblin artificer), Creak (warforged barbarian), Valrick (human warlock), and Sorel (gnome cleric). Learned about the Last War, docents, colossi. Met Starrin d'Cannith (engineer-slave conducting the train eternally). Akilles fulfilled a broken contract via Kolyarut Malthadrax, exiting to the <strong>Hall of Concordance</strong> in Sigil. On his way back to the Sanctum, noticed a disruption in reality — would later become the entrance to the Lady of Pain's maze.</p>
+<p>Akilles found himself on the cursed <em>Mourning Rail</em> in Eberron and <strong>became a zombie himself</strong> (his undead traits and hunger return whenever he is aboard). Teamed up with Skai Kor (goblin artificer), Creak (warforged barbarian), Valrick (human warlock), and Sorel (gnome cleric). Learned about the Last War, docents, colossi. Met Starrin d'Cannith (engineer-slave conducting the train eternally). Akilles fulfilled a broken contract via Kolyarut Malthadrax, exiting to the <strong>Hall of Concordance</strong> in Sigil. On his way back to the Sanctum, noticed a disruption in reality — would later become the entrance to the Lady of Pain's maze.</p>
 </div>
 
 <div class="card">
@@ -2979,30 +3221,30 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 </div>
 
 <div class="card" style="border-left:4px solid var(--bronze)">
+<h4>Session 31 — Zybilna Wakes (10/10/26) ✅</h4>
+<p>Tib sided with the party. They killed the <strong>Hour-Frozen Knight</strong> quickly, offered gifts at the hourglass (Marianne gave the Magpie's Coin and the mirror), and woke <strong>Zybilna</strong>, who shared <strong>Secret #2: Iuz's role</strong> in Vecna reaching Sigil. Rewards: <strong>Prismeer's Hospitality</strong>, all three Minor boons, and <strong>Rod piece 5</strong>. Only a few hours had passed at home. <span class="badge badge-green">LEVEL UP → 16</span></p>
+</div>
+
+<div class="card" style="border-left:4px solid var(--bronze)">
 <h4>Session 28 — The Bronte Trap, Sprung</h4>
 <p><strong>Silverymoon — The Bronte Trap (Ch. Silverymoon).</strong> Bronte died to her geas failsafe; Marion protected and hidden (scry-block pendant); Bronte's journals revealed her grief-to-cult descent. Spy leak hinted but Olaf unsuspected. Party splits: Mari → Sigil; Jimothy &amp; Zephyr → cult-hunt.</p>
 </div>
 
 <div class="card highlight">
-<h4>📍 Current — Silverymoon (aftermath)</h4>
-<p>The Bronte trap is sprung and <strong>Bronte is dead</strong>; Marion is hidden with his grandfather. The party is split in intent — Mari toward <strong>Sigil</strong>, Jimothy &amp; Zephyr toward the <strong>cult-hunt</strong>. Next arc: <strong>Feywild</strong> (Rod piece 5) and <strong>Tovag</strong> (obelisk 2), either order.</p>
+<h4>Silverymoon aftermath (after Session 28)</h4>
+<p>The Bronte trap was sprung and <strong>Bronte is dead</strong>; Marion is hidden with his grandfather. The party split in intent — Mari toward <strong>Sigil</strong>, Jimothy &amp; Zephyr toward the <strong>cult-hunt</strong> (still unplayed; parked on the Summary tab). They went to the Feywild next.</p>
 </div>
 
 <h3 style="margin-top:30px">📅 Upcoming Chapters</h3>
 
 <div class="card" style="border:1px dashed var(--gold);opacity:.8">
-<h4><span class="badge badge-upcoming">IN PROGRESS</span> Palace of Heart's Desire — Feywild <span style="font-size:.8rem;color:var(--text2)">(prep on 🌸 Feywild tab)</span></h4>
-<p><strong>Rod Piece #5 (Find the Path).</strong> Villain-free desire-maze: Zybilna's (Tasha's) palace has spiraled into chaos from her fractured memories. Party reassembles her lost memories — surfacing that her son <strong>Iuz</strong> unwittingly enabled Vecna's conquest — while facing tailored manifestations of each PC's heart's desire.</p>
-</div>
-
-<div class="card" style="border:1px dashed var(--gold);opacity:.8">
-<h4><span class="badge badge-upcoming">UPCOMING</span> Tovag — Bonewhite Monolith (Obelisk #2) <span style="font-size:.8rem;color:var(--text2)">(prep on 🌋 Tovag tab)</span></h4>
-<p>Attune the 2nd obelisk at <strong>Kas's abandoned citadel</strong>, reached via Jimothy's Mist Talisman. <strong>Kas stays absent</strong> — the domain plays as dread of his return, seeding his confusion-sowing reintroduction for the endgame.</p>
+<h4><span class="badge badge-upcoming">UP NEXT</span> Tovag — Bonewhite Monolith (Obelisk #2) <span style="font-size:.8rem;color:var(--text2)">(prep on 🌋 Tovag tab)</span></h4>
+<p>Attune the 2nd obelisk at <strong>Kas's abandoned citadel</strong>. Jimothy's Mist Talisman calls the <strong>Cyre 1313</strong>, which carries the party there. About 2 sessions; ends at level 17. <strong>Kas stays absent</strong> — the domain plays as dread of his return, seeding his confusion-sowing reintroduction for the endgame.</p>
 </div>
 
 <div class="card" style="border:1px dashed var(--gold);opacity:.8">
 <h4><span class="badge badge-upcoming">UPCOMING</span> Tomb of Horrors — Oerth</h4>
-<p><strong>Rod Piece #6.</strong> Dangerous tomb designed by Acererak. Must face Rerak (simulacrum of Acererak). Nearby obelisk from Tomb of Annihilation should be findable. Possible encounter: Kill Arkhan the Cruel to retrieve the <strong>Hand of Vecna</strong>.</p>
+<p><strong>Rod Piece #6.</strong> Acererak's tomb on Oerth, scaled for level 17. Chapter 7's framing with the classic Tomb of Horrors rooms; Rerak (Acererak's simulacrum) and the full Acererak. The <strong>Moss-Covered Monolith</strong> stands outside, carved with Acererak's warning. <strong>Arkhan the Cruel</strong> and the <strong>Hand of Vecna</strong> are part of this arc.</p>
 </div>
 
 <div class="card" style="border:1px dashed var(--gold);opacity:.8">
