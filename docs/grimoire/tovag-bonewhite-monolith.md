@@ -141,8 +141,8 @@ The traits fade one hour after he leaves the Mists on the ride home.
 
 - **Creak** is delighted that Akilles is a zombie again. He offers to share his "snacks," compares notes on the best cuts, and treats Akilles like a long-lost drinking buddy for the rest of the ride. If Akilles fails a Hunger save in this car, Creak hands him a haunch of something before he can bite anyone. Creak won't say what it was.
 - **Skai Kor** explains how to get off at Tovag (see R4): the engine has to be calmed during a **resonance window**, and the train needs a "key" offered to it.
-- **Valrick Stone** reads the party fast. He clocks Olaf right away as someone wearing a face that isn't his whole self, smiles, and says nothing. (He might say something later, if you want to tighten the screws on Olaf.)
-- **Sorel** saw the train pass through Tovag years ago and saw the obelisk glow crimson as it passed. He tells the party to watch for that glow in the windows. That's their stop.
+- **Valrick Stone** has watched the windows for years and saw the obelisk glow crimson when the train passed through Tovag. He tells the party to watch for that glow in the windows. That's their stop.
+- **Sorel**, a priest of Dol Arrah, senses the taint of Vecna's service on Olaf the moment Olaf walks past. He falls silent mid-prayer, watches Olaf for the rest of the ride, and says nothing for now. (He might say something later, if you want to tighten the screws on Olaf.)
 
 Let the party sample the cursed banquet if they want (use the food table from the Cyre 1313 module).
 
