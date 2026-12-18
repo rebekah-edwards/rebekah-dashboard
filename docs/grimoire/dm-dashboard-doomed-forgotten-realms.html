@@ -223,6 +223,7 @@ tr:hover td{background:color-mix(in srgb,var(--gold) 3%,transparent)}
 <symbol id="i-expand" viewBox="0 0 24 24"><path d="m7 5.5 5 5 5-5M7 13.5l5 5 5-5"/></symbol>
 <symbol id="i-collapse" viewBox="0 0 24 24"><path d="m7 10.5 5-5 5 5M7 18.5l5-5 5 5"/></symbol>
 <symbol id="i-book" viewBox="0 0 24 24"><path d="M4 5.5C6.5 4.2 9.5 4.2 12 6c2.5-1.8 5.5-1.8 8-.5v13c-2.5-1.3-5.5-1.3-8 .5-2.5-1.8-5.5-1.8-8-.5v-13Z"/><path d="M12 6v13"/></symbol>
+<symbol id="i-skull" viewBox="0 0 24 24"><path d="M12 3c-4.4 0-7.5 3-7.5 7 0 2.4 1.1 4 2.5 5v3.5h10V15c1.4-1 2.5-2.6 2.5-5 0-4-3.1-7-7.5-7Z"/><circle cx="9.2" cy="10.8" r="1.5"/><circle cx="14.8" cy="10.8" r="1.5"/><path d="M10.5 18.5V21M13.5 18.5V21"/></symbol>
 <symbol id="i-search" viewBox="0 0 24 24"><circle cx="11" cy="11" r="6.5"/><path d="m16 16 5.5 5.5"/></symbol>
 </svg>
 <button id="menu-toggle" onclick="document.getElementById('sidebar').classList.toggle('open')">☰</button>
@@ -236,6 +237,9 @@ tr:hover td{background:color-mix(in srgb,var(--gold) 3%,transparent)}
 <span class="nav-section-label">Next Session</span>
 <a href="#" data-page="tovag"><svg class="icon"><use href="#i-mountain"/></svg> Tovag — Obelisk</a>
 <a href="#" data-page="ripples"><svg class="icon"><use href="#i-ripples"/></svg> Lady of Pain Effects</a>
+<div class="nav-divider"></div>
+<span class="nav-section-label">Upcoming</span>
+<a href="#" data-page="tomb"><svg class="icon"><use href="#i-skull"/></svg> Tomb of Horrors — Rod 6</a>
 <div class="nav-divider"></div>
 <span class="nav-section-label">Campaign</span>
 <a href="#" data-page="bible"><svg class="icon"><use href="#i-book"/></svg> Campaign Bible</a>
@@ -1924,6 +1928,1381 @@ If a PC says she looks like Tasha: she tilts her head. "So she told you. Good �
 <p>Homebrew (this campaign): the Cyre 1313's route and resonance windows; Malthadrax's contract; Akilles's Mourning Rail Undeath; the obelisk and its guardian; Corvath, Cerrin, the Arbiter, Pell, Mother Hesk, Brother Anzel, and Vocar the Younger; the Doomed timeline's burned forest.</p></div>
 </div>
 
+<!-- ==================== TOMB OF HORRORS ==================== -->
+<div class="page" id="page-tomb">
+<h2>Tomb of Horrors — Rod Piece 6</h2>
+<p style="color:var(--text2);font-size:.92rem">Rod piece 6 of 7 · The Moss-Covered Monolith (obelisk) · Arkhan the Cruel and the Hand of Vecna</p>
+<p style="font-size:.8rem;color:var(--text2)">Source: <code>arc-prep/ch7-tomb-of-horrors.md</code> in the project files (approved 12/18/26). Runs after Tovag: party enters at <strong>level 17</strong>, leaves at <strong>18</strong>. Initiative presets are on the Initiative Tracker under 💀 Tomb.</p>
+<div class="card highlight">
+<h4>Running This Chapter</h4>
+<p>This chapter begins after the party returns from Tovag. A character holding the Rod pieces instinctively knows the sixth piece lies on the <strong>Isle of Serpents on Oerth</strong>, and the Sigil Sanctum portal opens on the island's lagoon.</p>
+<p>The party arrives in the middle of a kraken attack on a crew of archaeologists. Their leader, Laysa Matulin, has spent a year digging out a "foreign" tomb near the coast. The players will recognize it long before Laysa does: it's the <strong>Tomb of Horrors</strong>, Acererak's most infamous dungeon. In this reality, Acererak's old apprentice-master Vecna owns the multiverse. Acererak has moved the tomb's best rooms onto the Isle of Serpents, so its doors now hold the Rod piece and the souls of every party that came for it.</p>
+<p>Outside the tomb stands the <strong>Moss-Covered Monolith</strong>, the third Netherese obelisk, which Acererak has vandalized with a carved taunt. Inside, the party works through the classic rooms, now staffed by the cast of the XP version: Bik-Bonk the riddling goblin skeleton, Gary the friendly zombie, and the late Bill. Rerak, the simulacrum who resets the traps, has been reading the same hostile welcome speech for six hundred years and is very tired. At the bottom waits <strong>Acererak himself</strong>, the full archlich, bound to his crypt for as long as the Rod piece stays in it.</p>
+<p>When the party walks out with the Rod piece, <strong>Arkhan the Cruel</strong>, Tiamat's champion and the bearer of the <strong>Hand of Vecna</strong>, is waiting on the beach to take it from them.</p></div>
+<div class="collapsible">
+<div class="collapsible-header">Pacing (about 2 sessions)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Session</th>
+<th>Covers</th>
+<th>Natural stopping point</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>A</td>
+<td>Kraken, camp, Monolith, tomb areas 1 to 19</td>
+<td>Rerak's bargain in the Bye-Bye Room (area 19)</td>
+</tr>
+<tr>
+<td>B</td>
+<td>Tomb areas 20 to 33, Acererak, Arkhan on the beach</td>
+<td>Level up, return to Sigil</td>
+</tr>
+</tbody>
+</table></div>
+<p>If you need a third session, split B after the Pillared Throne Room (area 25).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Character Advancement</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The party should be <strong>17th level</strong> when this chapter begins, since Tovag levels them from 16 to 17. They gain a level (to <strong>18th</strong>) after they leave the tomb with the sixth Rod piece and deal with Arkhan. If you run this chapter before Tovag, play it at 16th and drop one minion group from each combat.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Power of Secrets</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The original chapter has two secrets, and this version keeps the same two:</p>
+<ul>
+<li><strong>Marian's Secret.</strong> Marian Xavere, the camp's mage, once admired Acererak and nearly studied necromancy. See "Archaeologist Camp."</li>
+<li><strong>Rerak's Secret.</strong> The simulacrum who resets the tomb's traps resents Acererak and never wanted to serve him. See area 19.</li>
+</ul>
+<p>There are no secrets at the obelisk, and the chapter uses no card draws.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">The Sixth Rod Piece</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The sixth piece rests in the <strong>Crypt Vault (area 33b)</strong>, behind Acererak. While it is inside the crypt, Acererak is bound there (the same binding that held Rerak in the original chapter). Holding the piece lets its wielder cast <em>Mirage Arcane</em> once per dawn.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Combat in This Chapter</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>This party is overpowered by gear and magic, so every fight here comes with <strong>environmental effects, minions, or extra enemies</strong>, listed under "Making It Hurt." Use as many as the table needs. If a fight ends in two rounds, the next one should start with the extra layer already in play.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Tone: Horror Played Straight, Comedy Played Straighter</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The Tomb of Horrors is lethal, and the comedy works best when the NPCs treat the absurdity as ordinary. Gary doesn't think it's strange that he's a zombie holding half a key. Bill died of dehydration while waiting to betray someone. Rerak keeps a ledger of every adventurer's death with notes. Let the players laugh, then drop a 10d10 ceiling on them.</p>
+<p>New absurdist and darkly comic beats in this version are marked <strong><span class="badge badge-gold">Comedy</span></strong>.</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Oerth and the Isle of Serpents</h3>
+<div class="card">
+<p>This chapter takes place on <strong>Oerth</strong>, in the Greyhawk setting: Acererak's home world and the birthplace of Vecna. (Canon note: the <em>Tomb of Annihilation</em> is in Chult on Toril; the <em>Tomb of Horrors</em> is on Oerth. The Monolith's "jungle under red skies" clue fits the Isle of Serpents. It doesn't mean Chult.)</p></div>
+<div class="collapsible">
+<div class="collapsible-header">Researching the Isle in Sigil</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Characters who research the Isle of Serpents in Sigil (the Sanctum library, or Tasha if she's in a sharing mood) learn the following:</p>
+<ul>
+<li><strong>Acererak's Machinations.</strong> Long ago, the archlich Acererak tore through the Isle of Serpents looking for artifacts, burned its villages, and stole their sacred treasures. Survivors' descendants still live there and want those treasures back.</li>
+<li><strong>Geography.</strong> The island is part of the Asperdi-Duxchan Chain. It is warm, full of venomous snakes, and riddled with coastal caves.</li>
+<li><strong>Reputation.</strong> Outsiders say the island is unlucky. The locals know that's a rumor left over from Acererak's visit.</li>
+<li><strong>Legend.</strong> Everyone on Oerth knows the Tomb of Horrors: a labyrinth under a lost hill, built to kill treasure-seekers, with a demilich at the bottom. Sages disagree on where it is. Gygax's own notes listed six possible sites. Mordenkainen, if asked, says dryly that "the tomb is wherever Acererak finds it amusing to be."</li>
+<li><strong>Vecna's Shadow.</strong> (Mordenkainen only.) Acererak was Vecna's apprentice. If the Whispering One has rewritten the world, Acererak is either his loyal servant or the one creature in the multiverse rude enough to ignore him. Mordenkainen doesn't know which.</li>
+</ul>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Legend of the Tomb (handout, if anyone casts <em>Legend Lore</em>)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>Somewhere under a lost and lonely hill lies a labyrinthine crypt, filled with terrible traps and a few strange and ferocious monsters. Within it lie rich and magical treasures, and somewhere within rests the one who built it. He has slain a thousand thousand fools and kept every one of their souls. In this world he keeps something more: a seventh of the thing that was made to unmake a spider queen, and the screams of everyone who tried to take it.</p>
+</div>
+<hr />
+</div></div>
+</div>
+
+<h3>Part 1: Arrival</h3>
+<div class="collapsible">
+<div class="collapsible-header">Down to Oerth</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The Sanctum portal opens onto a ground-level cave mouth in a cliff overlooking a lagoon (EoR map 7.1).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Kraken Attack!</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Kraken</strong>.)</em></p>
+<div class="card read-aloud">
+<p>You step into warm sea air and the smell of salt and rot. Below the cliff, a lagoon churns white. Tentacles as thick as tree trunks lash out of the water toward a beach where people in hiking gear are running, screaming, and in one case trying to fend off a tentacle with a shovel.</p>
+</div>
+<p>The <strong>kraken</strong> was wounded by a whaling boat this morning and is hungry and furious. At this party's level, a 250-hit-point kraken is a speed bump, so use the following instead.</p>
+<p><strong>Making It Hurt</strong>
+- <strong>Full-strength kraken.</strong> The kraken has its full 472 hit points. The "wounded" detail is flavor: an old harpoon still hangs from one tentacle.
+- <strong>Kraken cult.</strong> Two <strong>kraken priests</strong> stand waist-deep in the surf, chanting. They've been feeding the kraken archaeologists for a week. Each round on initiative count 10, a priest can grant the kraken temporary hit points equal to 2d10 + 10.
+- <strong>Sahuagin raiders.</strong> Eight <strong>sahuagin</strong> and one <strong>sahuagin baron</strong> come out of the water on round 2 to drag archaeologists into the lagoon. A dragged archaeologist drowns at the end of the sahuagin's next turn unless rescued.
+- <strong>Fifteen people in the splash zone.</strong> There are 15 archaeologists (commoners, except the named NPCs below). The kraken's Lightning Storm and Fling don't care who's on the beach. Each archaeologist the party saves is worth a favor later.
+- <strong>Rising surf.</strong> Starting on round 3, the 2-foot shallows become 5 feet deep (difficult terrain for Medium creatures, and the sahuagin get advantage on attacks there).
+- <strong>Collapsing beach shelf.</strong> Any creature that takes thunder or force damage while standing on the beach's wet sand must succeed on a DC 15 Dexterity saving throw or slide 10 feet into the water.</p>
+<p>If the party ignores the fight, the kraken eats eight archaeologists and the priests escape. Laysa, Talo, Vogren, and Marian always survive.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> The archaeologist with the shovel is named <strong>Pell</strong>. He survives no matter what, gets knocked into the lagoon at least once, and introduces himself to every party member separately as "the guy with the shovel." He's proud of it.</p>
+<p>If the party drives the kraken off without killing it, note that. The kraken can return in Part 4.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Meeting Laysa Matulin</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>A stout woman with bronze skin and curly dark hair held back with a bright scarf sprints toward you, half-laughing with relief. "That," she says, "was the most expensive fishing trip of my life. Come on. We have tea, and I have questions."</p>
+</div>
+<p><strong>Laysa Matulin</strong> (chaotic good human, pirate-turned-archaeologist; use the <strong>assassin</strong> stat block) is descended from the island's original people. She wants back the six ancestral treasures that a "skeletal mage" stole from her village centuries ago.</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Archaeologist Camp</h3>
+<div class="card">
+<div class="card read-aloud">
+<p>Tents sit between the shore and the jungle. Armor and digging tools lie scattered across the sand. An elf and an orc, each wearing a pendant shaped like an arc of seven stars, tend the wounded with glowing hands. On the other side of camp, a woman sits hunched over a spellbook, muttering, surrounded by sketches of skulls.</p>
+</div></div>
+<div class="collapsible">
+<div class="collapsible-header">Laysa's Goals</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Laysa shares freely:</p>
+<ul>
+<li><strong>Foreign Complex.</strong> The tomb doesn't look like anything her people built. Whoever made it built it to kill.</li>
+<li><strong>Some Progress.</strong> Her crew uncovered three tunnel mouths on the north face of a skull-shaped hill a mile inland. Two of them are false entrances (they lost two people finding that out). They think the middle one is real.</li>
+<li><strong>Stolen Treasures.</strong> A skeletal mage burned her ancestral village and walked off with six treasures:</li>
+</ul>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Treasure (as Laysa describes it)</th>
+<th>What it is</th>
+<th>Where it is now</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Ebony wand with bones and feathers</td>
+<td>+3 <em>Wand of the War Mage</em></td>
+<td>Area 8, Forest of Spirits Mirage</td>
+</tr>
+<tr>
+<td>Ring of golden stars</td>
+<td>Mundane storytelling ring</td>
+<td>Area 13, Bik-Bonk's Room</td>
+</tr>
+<tr>
+<td>Sacred scimitar of the serpent spirits</td>
+<td><em>Sword of Sharpness</em> (scimitar)</td>
+<td>Area 18, Jade Serpent Guardians</td>
+</tr>
+<tr>
+<td>Copper tablets engraved with incantations</td>
+<td><em>Manual of Bodily Health</em></td>
+<td>Area 23, Library</td>
+</tr>
+<tr>
+<td>Crystal orb used in rituals</td>
+<td><em>Crystal Ball</em> (rose quartz)</td>
+<td>Area 24, Arcane Laboratory</td>
+</tr>
+<tr>
+<td>Blue silk ceremonial sash</td>
+<td><em>Robe of Stars</em></td>
+<td>Area 33b, Crypt Vault (draped under the Rod piece)</td>
+</tr>
+</tbody>
+</table></div>
+<p>For each treasure returned, Laysa pays five gemstones worth 500 gp each from the pouch on her belt.</p>
+<ul>
+<li><strong>A Visitor (foreshadowing Arkhan).</strong> "Two days ago a dragonborn came through. Red scales, black armor, a tortle and a minotaur with him, and a manticore that ate our goat. His left hand was wrong: withered, gray, like a dead man's hand sewn on at the wrist. He asked whether we'd found 'the archlich's door' and whether anyone had come asking about a rod. I told him to go away. He laughed and said he'd wait for someone more qualified to open it." A DC 15 Intelligence (History or Religion) check identifies the description as <strong>Arkhan the Cruel</strong>, champion of Tiamat. A result of 20 or higher also recognizes the hand as the <strong>Hand of Vecna</strong>.</li>
+</ul>
+<p>Laysa gives the party a rough map of the hill's north face and three tunnel mouths, and offers to guide them.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Talo Yieria and Vogren Starcloak, Priests and Healers</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p><strong>Talo</strong> (elf) and <strong>Vogren</strong> (orc) are a married couple and neutral good <strong>priests</strong> of Celestian, Oerth's god of stars and wanderers. Their advice:</p>
+<ul>
+<li><strong>Reciprocity.</strong> The island's spirits punish taking without giving. Leave something for anything you take.</li>
+<li><strong>Respect.</strong> Offerings of money, food, craft, or kindness earn the spirits' favor. (This pays off in area 18.)</li>
+</ul>
+<p>If the party comes back to camp partway through, Talo and Vogren heal them.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> Vogren has a running bet with Talo about how many members of the party will come back. He bet low. He's quietly hoping to lose.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Marian Xavere, Resident Mage</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p><strong>Marian Xavere</strong> (neutral human <strong>mage</strong>) joined Laysa because she's obsessed with magical traps and artifacts. She can tell the party everything in Acererak's entry in the original appendix B, and she knows the Tomb of Horrors legend well. She does not believe this is the <em>actual</em> Tomb of Horrors ("That's a story for children") until the party proves it.</p>
+<ul>
+<li><strong>Magic Items.</strong> Marian lends a <em>Lantern of Revealing</em> freely. She is reluctant to lend her <em>Gem of Seeing</em> (DC 18 Charisma (Persuasion) check). Truesight matters a lot in this tomb, so let the players know the gem exists.</li>
+<li><strong>Marian's Secret.</strong> When characters talk with Marian at length, she speaks about Acererak with enthusiasm and a flicker of guilt. If someone remarks on it, she admits she once admired the archlich and came close to studying necromancy before she realized what it cost. Learning this counts as a secret for the Power of Secrets rules.</li>
+</ul>
+<p><strong>Player Beat: Olaf.</strong> Marian's sketches include a copy of a Greyhawk fresco of Vecna and Acererak together, master and apprentice. Olaf feels a jolt when he sees it: the first of his "before" flashes outside Sigil (see "Olaf's Flashes" below).</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Part 2: The Moss-Covered Monolith</h3>
+<div class="card">
+<p>The third Netherese obelisk stands at the foot of the skull-shaped hill, a hundred yards from the tunnel mouths. Laysa's crew calls it "the rude rock."</p>
+<div class="card read-aloud">
+<p>Near the base of the hill, a fifteen-foot obelisk of cracked stone is draped in vines and black moss. Thick green lichen clings to every pit in its surface, and the air around it smells like rot. Three stone gargoyles with the faces of bearded devils watch you from ledges carved into the hillside, their mouths open in silent screams.</p>
+</div>
+<ul>
+<li><strong>Recognition.</strong> Characters who saw the holograms in Sigil's Well of Silent Conviction recognize the Moss-Covered Monolith at once. Zephyr's Dolindar pendant grows warm.</li>
+<li><strong>Aura.</strong> The obelisk radiates strong abjuration magic. A paladin's Divine Sense detects a fiendish presence inside it. Acererak is half-demon, and he left a piece of himself in the stone to guard his joke.</li>
+</ul></div>
+<div class="collapsible">
+<div class="collapsible-header">Acererak's Warning (new message)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Clearing the vines and moss from the obelisk's south face reveals a message carved in Common. Give the players a handout:</p>
+<div class="card read-aloud">
+<p><em>Welcome, little seekers, to my isle of bones.</em>
+<em>The sixth of seven sleeps beneath these stones,</em>
+<em>beside the souls of braver fools than you.</em>
+<em>I keep them in my jewels. They're screaming too.</em>
+<em>Count every door. Then trust that count to lie.</em>
+<em>Walk in on two feet. Leave on none. Then die.</em>
+<em>Or turn around, and live a little more.</em>
+<em>But do come in. I've waited. Mind the floor.</em>
+— A.</p>
+</div>
+<p>The message hints at the Rod piece ("the sixth of seven"), the trapped souls ("in my jewels" is Rerak's soul-gem eyes), and the tomb's false doors.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> Beneath the poem, in much smaller and much newer letters, someone has scratched: <em>"DON'T PRESS THE BUTTON. —T."</em> This refers to the Clock Room (area 17). Pressing the button is required there, and "T." was Tallic the Bold, whose ghost is in area 33. Tallic was wrong about many things.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Attuning the Obelisk</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Attunement works as it did at Ythryn: a character holding the Rod pieces touches the obelisk, and the Rod's Netherese glyphs flare in answer. When attunement begins, the clue manifestation floods the area:</p>
+<div class="card read-aloud">
+<p>The world flickers. For an instant you stand in dense jungle under a blood-red sky, and you hear drums, and somewhere close by, weeping.</p>
+</div>
+<p>The drums are the island's old ceremonies, and the weeping is the souls in Rerak's eyes, which the obelisk can hear. Vecna's corruption fights back, and the fiend Acererak left in the stone tears free.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Guardian Fight</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Monolith</strong>.)</em></p>
+<p><strong>Enemies</strong>
+- <strong>Nalfeshnee</strong> (the fiendish presence; it calls itself "the Footnote" and is bitter that it was put in a rock to guard a limerick).
+- <strong>Six gargoyles</strong>: the three on the ledges and three more that peel off the hillside.</p>
+<p><strong>Making It Hurt</strong>
+- <strong>Strangling vines.</strong> The vines around the Monolith animate. At the start of each round, each creature within 30 feet of the obelisk must succeed on a DC 18 Strength saving throw or be restrained (escape DC 18). A restrained creature takes 2d10 poison damage at the start of each of its turns as thorns pump in rot.
+- <strong>Blood-red rain.</strong> The clue manifestation's red sky becomes real for the fight. The area is lightly obscured, and any creature that ends its turn without cover must succeed on a DC 16 Constitution saving throw or take 3d6 necrotic damage.
+- <strong>Attunement takes time.</strong> The character attuning must use their action each round to hold the connection, for 3 rounds (they don't need to be consecutive). If the character is moved more than 5 feet from the obelisk, the round doesn't count.
+- <strong>The Footnote's Horror Nimbus</strong> targets the attuning character first.</p>
+<p>When attunement completes, the vines turn to ash, the rain stops, and any surviving fiend is pulled back into the stone with a sound like a cork leaving a bottle. <strong>Obelisks attuned: 3 of 5</strong> (Ythryn, Tovag, and this one; 2 of 5 if you run this chapter before Tovag).</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Part 3: Into the Tomb of Horrors</h3>
+<div class="collapsible">
+<div class="collapsible-header">The Hill</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The hill is low and flat-topped, maybe sixty feet high, three hundred yards long. Only weeds, thorns, and briars grow on its sides. Black rocks are scattered across its bald top.</p>
+</div>
+<p>From 200 feet up (flying, or a high vantage on the cliffs), the black rocks form a human skull, with rock piles for eyeholes, a nose, and a grin of jagged teeth. Laysa's crew cleared three tunnel mouths on the north face. The left and right ones are false entrances (areas 1 and 2). The center one leads to area 3.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Map</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Use the <strong>Tomb of Horrors map from the XP to Level 3 PDF</strong> (it uses the classic area numbers). This chapter keeps those numbers and puts the Wayward Souls content into them. The "Room Conversion" table shows where every original Chapter 7 area went, so nothing from the original is lost.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Room Conversion (Wayward Souls to Tomb of Horrors)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Original Ch. 7 area</th>
+<th>Now in Tomb of Horrors area</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>T1 False Entrance (fire)</td>
+<td>1 False Entrance Tunnel</td>
+</tr>
+<tr>
+<td>T2 False Entrance (arrows, door clue)</td>
+<td>2 False Entrance Tunnel</td>
+</tr>
+<tr>
+<td>T3 Tomb Entrance (spike pit, plank)</td>
+<td>3 Entrance Corridor (five covered pits, Acererak's floor message)</td>
+</tr>
+<tr>
+<td>T7 Skeleton Closet</td>
+<td>4 Forsaken Prison</td>
+</tr>
+<tr>
+<td>T8 Room of Myriad Archways</td>
+<td>5 Arch of Mist</td>
+</tr>
+<tr>
+<td>T4 Face of the Great Blue Devil</td>
+<td>6 Face of the Great Green Devil</td>
+</tr>
+<tr>
+<td>T5 Cave of Seven Casks</td>
+<td>7 Complex of Secret Doors</td>
+</tr>
+<tr>
+<td>T9 Forest of Spirits Mirage</td>
+<td>8 Forest of Spirits Mirage</td>
+</tr>
+<tr>
+<td>T6 Hall of Gemstones</td>
+<td>10 Great Hall of Spheres</td>
+</tr>
+<tr>
+<td>T10 Crushing Room Trap</td>
+<td>11 Crushing Room</td>
+</tr>
+<tr>
+<td>(classic ToH)</td>
+<td>12 Trapped False Doors</td>
+</tr>
+<tr>
+<td>T13 Celestial Sky Mirage</td>
+<td>13 Bik-Bonk's Room (XP)</td>
+</tr>
+<tr>
+<td>T11 Strange Altar</td>
+<td>14 Chapel of Evil</td>
+</tr>
+<tr>
+<td>(classic ToH)</td>
+<td>15 Stone Gate</td>
+</tr>
+<tr>
+<td>T12 Room of Respite</td>
+<td>16 Locked Oaken Door, and the room behind it</td>
+</tr>
+<tr>
+<td>T18 Hall of Discordance</td>
+<td>17 Clock Room (XP)</td>
+</tr>
+<tr>
+<td>T17 Jade Serpent Guardians</td>
+<td>18 Jade Serpent Guardians</td>
+</tr>
+<tr>
+<td>Rerak (T26), mirage-maker</td>
+<td>19 The Bye-Bye Room (XP)</td>
+</tr>
+<tr>
+<td>T16 Acid Pit Crossing</td>
+<td>20 Huge Pit (acid and spikes)</td>
+</tr>
+<tr>
+<td>T20a–b Void Closets</td>
+<td>21 Shifting Corridor (XP), the "wrong rooms"</td>
+</tr>
+<tr>
+<td>T22 Vortex Bridge</td>
+<td>22 Vortex Bridge</td>
+</tr>
+<tr>
+<td>T19 Library</td>
+<td>23 Library</td>
+</tr>
+<tr>
+<td>T23 Arcane Laboratory</td>
+<td>24 Arcane Laboratory</td>
+</tr>
+<tr>
+<td>T14 Juggernaut Arena</td>
+<td>25 Pillared Throne Room</td>
+</tr>
+<tr>
+<td>T15 Juggernaut Control Room</td>
+<td>26 Throne Control Room</td>
+</tr>
+<tr>
+<td>T24 Underwater Trench Mirage</td>
+<td>27 Drowned Stair Mirage</td>
+</tr>
+<tr>
+<td>(classic ToH)</td>
+<td>28 Wondrous Foyer, 29 Valves of Mithral</td>
+</tr>
+<tr>
+<td>T26 Crypt false treasures</td>
+<td>30 False Treasure Room (XP)</td>
+</tr>
+<tr>
+<td>T21 Phantasmal Mirage</td>
+<td>31 Phantasmal Crawlway</td>
+</tr>
+<tr>
+<td>T25 Crypt Doors ("die" in Draconic)</td>
+<td>32 Crypt Doors</td>
+</tr>
+<tr>
+<td>T26–T27 Crypt and Crypt Vault</td>
+<td>33 Crypt of Acererak, 33b Crypt Vault</td>
+</tr>
+</tbody>
+</table></div>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Features of the Tomb</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<ul>
+<li><strong>Walls, floors, and ceilings.</strong> Limestone, plastered and painted in brilliant colors that haven't faded in centuries. Chambers have 20-foot ceilings and halls 10-foot ones, unless noted. The walls are immune to <em>Passwall</em>, <em>Stone Shape</em>, <em>Disintegrate</em>, and any other spell that would change their shape. (Acererak has met adventurers before.)</li>
+<li><strong>Doors.</strong> Doors are stone or oak and unlocked unless noted. False doors are common, and four of them shoot spears (area 12).</li>
+<li><strong>Hidden Doors.</strong> Illusions conceal many doors. They can be found by touch, and creatures with truesight see them normally. <em>Dispel Magic</em> (DC 19) removes an illusion permanently.</li>
+<li><strong>Lighting.</strong> Crystal sconces burn with green flames that can't be put out. Crawlways and areas 31 and 32 are dark.</li>
+<li><strong>Covered Pits.</strong> Unless noted otherwise, pits are 10 feet deep with a counterweighted trapdoor that looks like floor and opens under any weight. A DC 15 Wisdom (Perception) check spots a lid's edges. Prodding a lid opens it on a DC 10 Strength check. A piton wedges it shut (DC 15 Strength check; on a failure the shim gives way when someone steps on it). Falling in deals falling damage plus 11 (2d10) piercing damage from spikes. <strong>Upgrade:</strong> the spikes are coated in Acererak's pet poison: DC 18 Constitution saving throw or be poisoned for 1 hour.</li>
+<li><strong>Planar Trammels.</strong> Any spell or effect that would move a creature to another plane (<em>Plane Shift</em>, <em>Etherealness</em>, <em>Astral Projection</em>, <em>Banishment</em>, <em>Gate</em>) consumes its resources but does nothing. <em>Teleport</em>, <em>Dimension Door</em>, and <em>Misty Step</em> work only within a single area. Creatures that try to go ethereal or astral anyway attract demonic attention: on a d20 roll of 17 or higher, a <strong>vrock</strong>, <strong>hezrou</strong>, or <strong>glabrezu</strong> shows up to ask what they're doing.</li>
+<li><strong>No Wandering Monsters.</strong> Nothing roams the tomb. Characters can rest near the entrance, but Rerak (area 19) resets triggered traps every 8 hours, and <strong>no one is told this.</strong></li>
+<li><strong>Rerak's Ledger. <span class="badge badge-gold">Comedy</span></strong> Rerak records every death in the tomb in a ledger, with commentary. Whenever a character dies or nearly dies (drops to 0 hit points), a faint green script appears on the nearest wall for a moment, in the same handwriting as the ledger: <em>"Ah. That one."</em> or <em>"Pressed it twice. Classic."</em> The ledger itself is in area 19.</li>
+</ul>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Corrupted Mirages and the Rod Piece</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The sixth Rod piece holds the power of <em>Mirage Arcane</em>. Rerak's resentment, soaked into the tomb for centuries, mixes with that power and produces <strong>mirages</strong>: illusions you can touch, smell, and drown in. They appear in areas 8, 13, 27, and 31. Creatures with truesight see through all of them.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Rerak, the Soul Harvester</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p><strong>Rerak</strong> is a false lich, an empowered simulacrum of Acererak (use the <strong>false lich</strong> stat block from the original chapter's appendix A). He resets traps and harvests souls. When anyone dies in the tomb, their soul is pulled into the gems in Rerak's eye sockets. After <strong>24 hours</strong>, Rerak passes those souls to Acererak, and they're lost forever.</p>
+<p>A dead party member's soul can be recovered within those 24 hours by getting Rerak to crush his gems (area 19) or by killing him. After 24 hours, the soul is in Acererak's staff, and destroying Acererak in area 33 releases it.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Olaf's Flashes</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Olaf has had "before" flashes only in Sigil. Here, the Rod piece's mirage magic makes the tomb bleed memories. Run each flash as a private note to Wren.</p>
+<ol>
+<li><strong>Camp (Marian's fresco):</strong> A flash of a black tower and a voice that sounds like his own saying "Yes, Master." It's gone in a second.</li>
+<li><strong>Area 24 (Arcane Laboratory):</strong> Among Acererak's simulacrum notes is a single line: <em>"The Master's new eye walks among them now. Amnesia is such a convenient costume."</em> Only Olaf understands it. Wren decides whether Olaf pockets the page.</li>
+<li><strong>Area 33 (Acererak):</strong> When Acererak first sees the party, he sends Olaf a <em>Message</em> that no one else hears: <em>"Give him my regards. Or don't. He never writes."</em> Acererak doesn't target Olaf with anything for the first round. He does after that.</li>
+</ol>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Acererak's Floor Message (area 3)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>A character who studies the red-tile path in area 3 all the way to the fork (DC 18 Intelligence (Investigation), or automatically with 10 minutes of crawling) sees barely visible runes in the mosaic. The message is a list of ways to die, which double as hints. Give it as a handout:</p>
+<div class="card read-aloud">
+<p><em>ACERERAK WELCOMES YOU TO HIS TOMB OF HORRORS! WELCOME! HE IS CERTAIN YOU WILL DIE LIKE ALL THE OTHERS WHO CAME FOR HIS PRECIOUS SEVENTH-OF-A-ROD. SO, A FEW SUGGESTIONS FOR A QUICK DEATH. ANY OF THESE WILL DO:</em>
+<em>WALK INTO THE MIST BEFORE THE COLORS HAVE BEEN COUNTED.</em> (area 5: press yellow, blue, orange)
+<em>FEED THE GREEN DEVIL YOUR HAND INSTEAD OF YOUR MAGIC.</em> (area 6)
+<em>IN A HALL OF SPHERES, TRUST WHAT YOU SEE.</em> (area 10: the crawlways are illusions)
+<em>IN MY CHAPEL, TAKE THE GOLD AND RUN FOR THE ARCH.</em> (area 14)
+<em>WHEN THE CLOCK SAYS ZERO, PANIC.</em> (area 17: don't press the button again)
+<em>ACCEPT MY THANKS AND HURRY TO THE COUCH.</em> (area 19)
+<em>TOUCH A PILLAR. ENJOY THE VIEW.</em> (area 25)
+<em>TOUCH MY TREASURE BEFORE I'M READY TO RECEIVE YOU.</em> (area 30 and 33)
+<em>SAY WHAT YOU CAME HERE TO DO, IN DRACONIC.</em> (area 32: the word is "die")
+<em>YOU WILL LEAVE MY TOMB. YOU WILL NOT LEAVE MY ISLAND.</em> (Arkhan)</p>
+</div>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> At the very end, much smaller: <em>"Wiping your feet is appreciated."</em></p>
+<hr />
+</div></div>
+</div>
+
+<h3>Tomb Locations</h3>
+<div class="collapsible">
+<div class="collapsible-header">1. False Entrance Tunnel <span style="font-size:.75rem;color:var(--text2)">(was T1)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The tunnel is roughly worked, and the ceiling overhead is thick with cobwebs. At the far end, a pair of oak doors with great iron ring pulls. Someone from the camp has painted the symbols for "danger" and "fire" on the floor.</p>
+</div>
+<p>A DC 10 Intelligence (Investigation) or Wisdom (Perception) check notices the ceiling is unstable. The doors are false, with solid stone behind them.</p>
+<p><strong>Fire Collapse Trap.</strong> Opening either door triggers it. A stone slab drops to seal the corridor behind the party, the ceiling collapses in 10-foot sections, and the sealed tunnel floods with magical fire. Each creature inside makes a DC 20 Dexterity saving throw, taking 28 (8d6) bludgeoning damage plus 28 (8d6) fire damage on a failed save, or half as much on a success. The slab can be lifted with a DC 18 Strength (Athletics) check as an action. The trap resets at dawn.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">2. False Entrance Tunnel <span style="font-size:.75rem;color:var(--text2)">(was T2)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>Strange pockmarks line the walls of this tunnel, which ends at a set of dark wooden doors.</p>
+</div>
+<p><strong>Arrow Trap.</strong> A creature that enters the marked stretch of tunnel for the first time on a turn, or ends its turn there, sets off a volley of spring-loaded arrows: DC 20 Dexterity saving throw, taking 27 (6d8) piercing damage on a failure or half as much on a success. A 5-foot strip along the east wall is safe.</p>
+<p><strong>Door's Message.</strong> The doors are false. Tiny letters on their face read:</p>
+<div class="card read-aloud">
+<p><em>"Acererak commends you! These doors lead nowhere, but your skill deserves a reward. Should you wish to go deeper, remember: the green one is hungry, but not for you. Feed it what you cast."</em></p>
+</div>
+<p>This is the clue for area 6.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">3. Entrance Corridor <span style="font-size:.75rem;color:var(--text2)">(was T3)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>Bright, brilliant colors are everywhere, the stones and pigments undimmed by centuries. The floor is a mosaic, with a winding path of red tiles about two feet wide snaking south. The walls and ceiling twenty feet above are plastered and painted: fields with grazing cattle, a stand of trees with wolves lurking, workers of every race and strange human-animal hybrids going about their tasks. Some frescoes show the rooms of a building: a library full of books, a torture-chamber door, a wizard's workroom.</p>
+</div>
+<p><strong>Covered Pits.</strong> The corridor has five covered pits (see "Features"). Laysa's crew found and opened one; a thin wooden plank lies across it. The other four are still hidden.</p>
+<p><strong>Hidden Door.</strong> At the bottom of the third pit, in the middle of its east wall, is a hidden door to area 4.</p>
+<p><strong>Acererak's Message.</strong> See "Acererak's Floor Message" above.</p>
+<p><strong>Forks.</strong> The red path splits. One branch leads into the Arch of Mist (area 5). The other runs to the face of the Green Devil (area 6).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">4. Forsaken Prison <span style="font-size:.75rem;color:var(--text2)">(was T7, Skeleton Closet)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>A tiny cell. A skeleton draped in cobwebs slumps in the corner, its fingers still hooked through the bars of a slot in the door. A gold choker set with a large black stone hangs around its neck.</p>
+</div>
+<p>The choker radiates necromancy. <strong>Necklace Trap:</strong> The first creature to touch it releases a burst of deathly energy in a 5-foot radius: DC 22 Constitution saving throw, taking 36 (8d8) necrotic damage on a failure or half as much on a success. After that, it's a mundane choker worth 1,200 gp.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> Scratched into the wall beside the skeleton in neat tally marks: 4,211 days. Under the last mark: <em>"Hidden door was behind me THE WHOLE TIME."</em> There is a hidden door behind him. It leads back to area 3.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">5. Arch of Mist <span style="font-size:.75rem;color:var(--text2)">(was T8, Room of Myriad Archways)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The red path runs straight into a stone archway filled with a thick veil of vapor. The two base stones and the keystone stick out slightly from the stones around them. As you come within reach, the left base stone glows yellow, the right one orange, and the keystone, seven feet up, blue.</p>
+</div>
+<p>Nothing clears the vapor or lets anyone see through it until the stones are pressed in order: <strong>yellow, blue, orange</strong>. Then the mist parts and the path continues east. Walking through then teleports the party to <strong>area 10</strong>.</p>
+<p><strong>Walking Through Clouded Mist.</strong> A creature that enters while the arch is still clouded is teleported back to the start of area 3 and must roll on the <strong>Flesh Warping</strong> table (see "Appendix: Flesh Warping"). The effect lasts 1 hour. <strong><span class="badge badge-gold">Comedy</span></strong> This happens constantly. Rerak's ledger has a whole page on it.</p>
+<p><strong>The Other Archways.</strong> In this version, the arch also connects to the old Room of Myriad Archways when someone presses the stones in the <em>wrong</em> order. The party arrives in a fog-filled octagonal room with eight arches (use original T8's text). Remap the destinations: North to area 3; Northeast to area 11; East to area 21's south room; Southeast to area 4; South to area 25 (a random spot among the pillars); Southwest to the basement under area 7; West to area 21's north room; Northwest to area 8.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">6. Face of the Great Green Devil <span style="font-size:.75rem;color:var(--text2)">(was T4, Face of the Great Blue Devil)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>A huge face of a green devil, made of mosaic tiles, fills the back wall. Its mouth gapes open, a perfect circle of total blackness. Its eyes are clouded white crystal. To the right of the face is a closed door.</p>
+</div>
+<p><em>Detect Magic</em> shows the eyes radiating abjuration and the mouth radiating something the caster can't identify. It's not an illusion.</p>
+<p><strong>The Mouth.</strong> The mouth holds a <strong>Sphere of Annihilation</strong> (the canon Tomb of Horrors death trap). Anything that enters the mouth is destroyed. Players with Tomb of Horrors knowledge will expect this. Let them be smug about it.</p>
+<p><strong>Opening the Devil's Door.</strong> When a creature within 5 feet of the face casts a spell using a spell slot, the slot is expended but the spell has no effect. The magic is absorbed, filling the face with charges equal to the slot's level, and the eyes glow green. At <strong>6 or more charges</strong>, the door to the right opens onto a passage leading to area 7. It closes after 10 minutes unless wedged open.</p>
+<p><strong>Upgrade.</strong> Each time the face absorbs a spell of 5th level or higher, the Sphere lurches 5 feet out of the mouth and back, and every creature within 10 feet must succeed on a DC 15 Dexterity saving throw or be pulled 5 feet toward it. Nobody should be pulled in without a second failure. Use this to make the party sweat, not to kill someone.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">7. Complex of Secret Doors: the Cave of Seven Casks <span style="font-size:.75rem;color:var(--text2)">(was T5)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The passage from area 6 winds through a maze of secret doors, all of them real. It ends in a low cave.</p>
+<div class="card read-aloud">
+<p>Crooked wooden planks line the floor of this cave. Seven casks are set into one wall, each painted with a different symbol and fitted with a spigot. Cups and tankards line shelves on the opposite wall.</p>
+</div>
+<p>Run this room exactly as original T5: the repeating Celestial verse on the shelves, the seven casks (green star, blue square, green crescent moon, red square, blue circle, green circle, red star), their effects, and the floorboard puzzle. The red square (<em>Potion of Gaseous Form</em>) gets the party through the 1-inch cracks into the basement. From there, a tunnel leads to the hidden Myriad Archways room (see area 5) and on to area 8.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> The tankards are engraved with names: TALLIC, MORWEN, SKAD, BEX, LITTLE OTTO. These are the members of the party that wrote the sign in area 30 (and who are now ghosts in area 33). Little Otto's tankard is a thimble.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">8. Forest of Spirits Mirage <span style="font-size:.75rem;color:var(--text2)">(was T9)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>You step into a wide glade. Bobbing lights drift between the branches. At its center stands a towering banyan tree choked in sickly vines. A path winds through the glade but vanishes when you try to focus on it.</p>
+</div>
+<p>Run as original T9. <strong>Abalahin</strong> (neutral <strong>treant</strong>) is real; the forest is a mirage tied to his life. <em>Remove Curse</em> on the vines frees him. He's grateful and drops the mirage. The ebony wand (+3 <em>Wand of the War Mage</em>, <strong>Laysa's treasure 1</strong>) is in his roots (DC 15 Persuasion to get it freely, DC 25 Sleight of Hand to steal it).</p>
+<p><strong>Spirit-Light Whispers</strong> (passive Perception 17+), updated for this tomb:
+- "The clock wants you to wait. Don't. Waiting is the trap. Pressing is not." (area 17)
+- "The master of this tomb longs to be free. Wouldn't you, if you were he?" (Rerak)
+- "Steal not from the library, for it holds trouble." (area 23)
+- "Illusions are we, born of wanderlust and a broken rod. Many more of us wait below."
+- "The jade serpents crave offerings." (area 18)
+- <strong><span class="badge badge-gold">Comedy</span></strong> "Gary is nice. Bill was not. Bill is also dead."</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">9. Hidden Passage</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>A plain tunnel from area 8 to area 10's north end, behind an illusory wall. Use it if the party skips the Arch of Mist.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">10. Great Hall of Spheres <span style="font-size:.75rem;color:var(--text2)">(was T6, Hall of Gemstones)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The floor here is inlaid tile, and the walls and ceiling are painted with animals, strange glyphs, and humans and human-like figures posing with colored spheres. Some hold their sphere overhead, some at the shoulder, some at their feet. At the south end, a stone archway is filled with cloudy vapor. Beside it stands an emerald-green statue of a crashing wave, with <em>"This wave is green"</em> carved on its base.</p>
+</div>
+<p>The glyphs mean nothing. The spheres are 2D paintings, positioned as in the XP PDF's table (gold overhead on the west wall first, and so on).</p>
+<ul>
+<li><strong>Illusory crawlways.</strong> The <strong>gold</strong> sphere (west wall, first) hides a crawlway to area 11. The <strong>red</strong> sphere (east wall, waist high) hides a crawlway to area 13. The <strong>black</strong> sphere (east wall, at feet) hides a crawlway to area 14. Touching an illusion reveals it. A DC 20 Intelligence (Investigation) check sees through it without touching.</li>
+<li><strong>False doors.</strong> Two on the west wall (DC 20 Wisdom (Perception) to find), one of which is a spear trap (area 12).</li>
+<li><strong>Secret one-way door.</strong> East wall, third position. It opens only with <em>Knock</em> or <em>Disintegrate</em> and leads to area 12's corridor.</li>
+<li><strong>The Archway.</strong> No matter how the stones are pressed, the south arch stays clouded. Anything that walks through is teleported to area 3, naked, with all its gear left in a pile under the arch. <strong><span class="badge badge-gold">Comedy</span></strong> Rerak's ledger: <em>"Naked again. Seventeenth this decade."</em></li>
+</ul>
+<p><strong>Gemstone Puzzle (from T6).</strong> Each painted sphere has a real gem set at its center. All but one are worthless crystal. The <strong>green</strong> sphere (east wall, held overhead) holds an emerald worth 1,000 gp (DC 20 Intelligence (Investigation) after 1 minute of study; DC 16 Arcana recalls that emeralds bind water elementals). Placing it in the divot in the wave statue's base opens a hidden door beside the statue, a shortcut to area 16. Touching any other gem makes the statue fire freezing magic down a 30-foot line, 5 feet wide: DC 20 Dexterity saving throw, taking 33 (6d10) cold damage on a failure or half on a success.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">11. Crushing Room <span style="font-size:.75rem;color:var(--text2)">(was T10)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Reached by the crawlway behind the gold sphere. Run exactly as original T10: the 20-foot ceiling pistons down to 6 inches above the floor on initiative count 20 each round for 1 minute (DC 20 Dexterity, 55 (10d10) bludgeoning and prone on a failure; the Strength-save brace option; <em>Immovable Rod</em> stops it).</p>
+<p>There is nothing in this room. There never was. <strong><span class="badge badge-gold">Comedy</span></strong> Painted on the floor, visible only after the ceiling rises the first time: a smiley face.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">12. Trapped False Doors</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Four false doors in the tomb (two in area 10, one in area 21, one in area 28) hide a spear trap. Opening one fires a spear at the opener or someone nearby (+11 to hit, range 60 feet, 9 (2d8) piercing damage). Closing and reopening the door fires another spear. A DC 20 Dexterity check with thieves' tools jams it. <strong>Upgrade:</strong> spears are poisoned (see "Covered Pits").</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">13. Bik-Bonk's Room <span style="font-size:.75rem;color:var(--text2)">(was T13, Celestial Sky Mirage; XP)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The crawlway behind the red sphere ends in a room that appears to be an open field under a starry night sky. It's a mirage hiding a bare stone room. Truesight (or a DC 14 Intelligence (Nature) check noting the stars are wrong, "as if made by someone who has never seen the sky") reveals the walls, a black dais, and an engraved black box.</p>
+<div class="card read-aloud">
+<p>Sitting on the box, swinging his little bony legs, is the skeleton of a goblin wearing a party hat. He brightens. "Visitors! Oh, visitors. Hello! Riddle?"</p>
+</div>
+<p><strong>Bik-Bonk</strong> was Acererak's goblin servant in life and is now bound to this room to ask riddles. He's supposed to be menacing. He isn't. He'd love to come along and can't leave the room (he tries, hits the doorway like a wall, and pretends he meant to). He knows Gary (area 21) and they share a secret handshake, which he'll teach anyone who answers a riddle correctly.</p>
+<p><strong>Riddles.</strong> Bik-Bonk asks riddles until the party answers three right or three wrong. Use these or your own:</p>
+<ol>
+<li>"I have a face and hands but no eyes and no fingers, and right now I'm counting down for you." <em>(A clock. Points at area 17.)</em></li>
+<li>"The more of me you take, the more you leave behind." <em>(Footsteps.)</em></li>
+<li>"You can hold me in your right hand but never in your left." <em>(Your left hand. Bik-Bonk giggles: "Unless you borrow someone else's! Like the Big Grumpy One's friend." He means Vecna's hand.)</em></li>
+<li>
+<p>"I'm a lie you can touch, a room you can drown in, and the sixth of seven." <em>(A mirage, or the Rod piece.)</em></p>
+</li>
+<li>
+<p><strong>Three right:</strong> Bik-Bonk gives the party a <em>Ring of Protection</em> and unlocks the box for them, disarming its trap. The box holds the delicate gold <strong>ring of golden stars (Laysa's treasure 2)</strong>.</p>
+</li>
+<li><strong>Three wrong:</strong> Bik-Bonk sighs, says "Rules are rules," and six <strong>swarms of poisonous snakes</strong> pour out of his rib cage. He was killed by snakes in life and is terrified of them, so he spends the fight screaming on top of the box. <strong>Upgrade:</strong> add two <strong>swarms of poisonous snakes</strong> per round for 3 rounds, and the room's mirage turns the field into tall grass (heavily obscured below 3 feet).</li>
+<li><strong><span class="badge badge-gold">Comedy</span> Marianne.</strong> Bik-Bonk sees Marianne's yuan-ti features and won't stop whispering "snake, snake, snake" for the rest of the visit. He's very polite about it.</li>
+<li><strong><span class="badge badge-gold">Comedy</span> Tib.</strong> If Tib Tatterglass is with the party, he and Bik-Bonk get into a riddle duel. It lasts until someone makes them stop. Tib wins, and Bik-Bonk is thrilled about it.</li>
+</ol>
+<p><strong>Box Trap.</strong> If the party opens the box without Bik-Bonk's help, run original T13's trap (DC 15 Investigation to spot, DC 15 Sleight of Hand to disarm, DC 20 Sleight of Hand or <em>Knock</em> to open; poisoned darts, DC 20 Dexterity, 10 (4d4) piercing and poisoned 1 hour).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">14. Chapel of Evil <span style="font-size:.75rem;color:var(--text2)">(was T11, Strange Altar)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Chapel</strong>.)</em></p>
+<p>The crawlway behind the black sphere opens into a temple.</p>
+<div class="card read-aloud">
+<p>A temple. The walls show scenes of ordinary life, but the figures have rotting flesh, skeletal hands, and worms. Among them, oddly, are holy symbols of good gods. An aisle runs between four rows of wooden pews to a low rail. Beyond it stands a dark triangular altar on a tiered dais, with a carved wooden chair behind it, brass candelabras on either side, and large white urns in the corners. A skeleton in rusted black chain mail lies by the west wall, its outstretched arm pointing to a stone archway filled with opaque, bright orange vapor.</p>
+</div>
+<ul>
+<li><strong>Aura.</strong> <em>Detect Evil and Good</em> or Divine Sense reads the chapel as consecrated. It's lying.</li>
+<li><strong>Pews.</strong> The seats are hinged. Each pew has a <strong>single gold piece</strong> under the seat. (One of these opens area 15.)</li>
+<li><strong>The Altar (from T11).</strong> Three niches in the altar's sides hold a gold, silver, and lead chest. Run original T11's contents and trap: removing a chest or its contents gives the room 1 minute to replace it with something of equal or greater value. If they don't, the gold chest summons six <strong>swarms of poisonous snakes</strong>, the silver chest releases a 15-foot burst of desiccating energy (DC 17 Constitution, 18 (4d8) necrotic), and the lead chest teleports in a <strong>death knight</strong>.</li>
+<li><strong>Upgrade (lead chest).</strong> The death knight arrives with four <strong>wights</strong> that climb out from under the pews. On the death knight's first turn, it lights the candelabras, and the chapel's false consecration flips: undead in the chapel gain advantage on saving throws, and living creatures that start their turn within 10 feet of the altar take 2d6 necrotic damage.</li>
+<li><strong>The Archway.</strong> The skeleton's pointing arm is a lie. The orange mist opens into a 10-foot room that teleports everyone inside to area 3, with a roll on the <strong>Flesh Warping</strong> table (lasts 1 hour).</li>
+<li><strong>Wall Slot.</strong> A DC 10 Wisdom (Perception) check on the east wall, opposite the arch, finds a small slot with the letter <em>O</em> faintly traced above it. See area 15.</li>
+</ul>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">15. Stone Gate</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The wedge-shaped stone in the chapel's east wall is laced with antimagic and can't be detected, moved, or changed by magic. The slot accepts a coin, a disc-shaped gem, or a magic ring. Inserting one makes the stone sink slowly into the floor, crushing the item, and opens a passage east. <strong><span class="badge badge-gold">Comedy</span></strong> A gold piece from the pews works fine. Players who feed it a magic ring first deserve the moment. From the east side, the gate opens with no item.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">16. Locked Oaken Door, and the Room of Respite <span style="font-size:.75rem;color:var(--text2)">(was T12)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>A thick oak door, bound with iron bands and several locks.</p>
+</div>
+<p>The door radiates abjuration. Anyone who listens hears far-off music and happy singing. No lock, spell, or force opens it. The only ways through are <em>Disintegrate</em> or destroying it (AC 15, 100 hit points).</p>
+<p>Behind it, the music is real.</p>
+<div class="card read-aloud">
+<p>A marble gazebo surrounded by flowering bushes, with a fountain at its center. A small brass music box on the fountain's rim is playing a cheerful tune. A painted sign on the gazebo reads: THIS ROOM IS SAFE.</p>
+</div>
+<p><strong>This room is safe.</strong> Nobody will believe it. The fountain heals 21 (6d6) hit points once per creature per dawn.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> The music box plays a jaunty song about Acererak, with one verse for each room in the tomb. Every verse ends with someone dying. The final verse is about the party, with blanks where their names go. It's catchy. Someone at the table will hum it for weeks.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">17. Clock Room <span style="font-size:.75rem;color:var(--text2)">(was T18, Hall of Discordance; XP)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>This room is empty except for a large clock on the north wall, its single hand pointing at 10, and a brass button beneath it. Eight niches line the side walls, each holding an instrument: lute, lyre, viol, flute, drum, dulcimer, shawm, horn.</p>
+</div>
+<p>The north wall is solid. The button is the only way forward.</p>
+<p><strong>The Countdown.</strong> When the button is pressed, the clock counts down from 10, one number every 6 seconds (one round). <strong>Count it down out loud at the table</strong> (from the XP version), and narrate each step:</p>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Count</th>
+<th>What happens</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>8</td>
+<td>The room goes dark.</td>
+</tr>
+<tr>
+<td>6</td>
+<td>The room flashes red.</td>
+</tr>
+<tr>
+<td>4</td>
+<td>The room shakes.</td>
+</tr>
+<tr>
+<td>3</td>
+<td>The room heats up, uncomfortably.</td>
+</tr>
+<tr>
+<td>2</td>
+<td>A bell tolls, and all eight instruments blaze purple and play together: DC 20 Wisdom saving throw, 16 (3d10) psychic damage on a failure or half on a success.</td>
+</tr>
+<tr>
+<td>1</td>
+<td>The room flashes every color at once.</td>
+</tr>
+<tr>
+<td>0</td>
+<td>A door appears in the north wall.</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Pressing the button again resets the clock</strong> to 10, and the effects start over. Nothing else happens. The whole room is a test of nerve. "DON'T PRESS THE BUTTON. —T." on the Monolith was Tallic, who pressed it 31 times. (Rerak's ledger has a tally.)</p>
+<p><strong>Mask Door (from T18).</strong> The door that appears at 0 is a double door with two theater masks, one elated and one despairing, with open mouth slots. It's locked. To open it, either:
+- Play an instrument with a DC 20 Charisma (Performance) check (disadvantage without proficiency). On a failure, take 16 (3d10) psychic damage. <strong>Olaf</strong> is a bard; let him shine here.
+- Put an arm in each mask's mouth. The mouths clamp down: 28 (8d6) piercing to one character using both arms, or 14 (4d6) each to two characters. Then the doors unlock.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">18. Jade Serpent Guardians <span style="font-size:.75rem;color:var(--text2)">(was T17)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Jade Serpents</strong>.)</em></p>
+<div class="card read-aloud">
+<p>A jade statue stands between this room's two exits: an armored woman from the waist up, six arms, a gleaming curved sword in each hand; from the waist down, a serpent's coils. Two large jade cobras rest in alcoves to the east, and two more in alcoves to the west.</p>
+</div>
+<p>When anyone enters, the central statue's eyes glow white and the cobras begin to move. The central statue uses the <strong>marilith</strong> stat block (a Construct). The cobras each use the <strong>spirit naga</strong> stat block (Constructs).</p>
+<p><strong>Making It Hurt</strong>
+- <strong>Four cobras, not two.</strong>
+- <strong>Sliding floor.</strong> The room's floor tiles are mounted on rails. On initiative count 20 each round, the marilith's tail strikes the floor and every tile shifts 10 feet in a random direction (roll a d8 for the direction). Each creature on the floor must succeed on a DC 17 Dexterity saving throw or be moved and knocked prone.
+- <strong>Jade reflection.</strong> Any spell that targets the marilith has a 25% chance of being reflected at the caster. The jade remembers being worshipped and dislikes being hit.</p>
+<p><strong>Appeasing the Statues.</strong> A character can use an action to make a DC 20 Charisma (Persuasion) check, with advantage if they offer food or treasure worth 50 gp or more (Talo and Vogren's advice). On a success, the statues become friendly and stop fighting. The statues were the island's guardians before Acererak stole them. If the party mentions Laysa, they're delighted, and the central statue hands over the <strong>sacred scimitar (<em>Sword of Sharpness</em>, Laysa's treasure 3)</strong>. They can tell the party about areas 19 and 20.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> If appeased, the four cobras ask whether the party has met "the little goblin with the riddles" and want to know if he's eating enough. He is a skeleton.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">19. The Bye-Bye Room <span style="font-size:.75rem;color:var(--text2)">(Rerak; XP)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Rerak</strong>.)</em></p>
+<div class="card read-aloud">
+<p>A long room with a checkerboard floor. At the far end, on a golden couch, lounges a rotting zombie in a crown and royal robes. He spreads his arms. "Congratulations! You made it past all the trials. You've freed my soul, and now I can rest in peace. Go now..."</p>
+</div>
+<p>The zombie is an illusion of Acererak (nothing harms it). Truesight shows the truth: sitting on the couch, reading the speech from a card in a flat voice, is <strong>Rerak</strong>, a false lich in faded robes, with two dull gems in his eye sockets and a thick ledger in his lap.</p>
+<p><strong>Trapdoor Floor.</strong> Every 5-foot square between the door and the couch is a trapdoor. Moving onto a square requires a DC 18 Dexterity saving throw. On a failure, the creature drops 10 feet into vapor that teleports it to area 3. On a success, it can keep moving, with a new save for each square.</p>
+<p><strong>At the Couch.</strong> If anyone reaches the couch, the illusion leans in and says: <em>"You almost had me there... but you're far from over."</em> Then Rerak stands up, sighs, and the fight starts.</p>
+<p><strong>Making It Hurt</strong>
+- <strong>Rerak</strong> (false lich) fights, along with <strong>four phase spiders</strong> and <strong>four swarms of insects (spiders)</strong> pouring from the couch cushions.
+- <strong>The floor keeps working.</strong> Every square that isn't next to the couch is still a trapdoor (DC 18 Dexterity each time a creature enters one).
+- <strong>Rerak resets.</strong> Once per round, Rerak can use his reaction to reset one triggered trapdoor or close one opened by the party.
+- <strong>Soul gems.</strong> Any creature that dies in this room has its soul pulled into Rerak's eyes at once.</p>
+<p><strong>Talking Rerak Down (Rerak's Secret).</strong> Throughout the fight, Rerak keeps telling the party to leave. Each time, any character can make a DC 19 Wisdom (Insight) check (no action) to hear the misery in it, as if he hates having to kill them.</p>
+<p>A character can use an action to make a DC 23 Charisma (Persuasion) check to turn Rerak against his creator. They have advantage if they mention the mirages, the ledger, Acererak's contempt for his simulacra (from the area 24 notes, if they've been there; Rerak doesn't know about those notes and is crushed to learn of them), or Laysa's people. After <strong>three successes</strong>, Rerak stops fighting and crushes the gems in his eye sockets, freeing every trapped soul. They pour out as gray light and drift toward the crypt (they'll matter in area 33).</p>
+<p>If the party talks with Rerak about his life, he admits he's been lonely for six centuries and that, as far back as he can remember, he never wanted to do any of this. <strong>Learning this counts as Rerak's Secret</strong> for the Power of Secrets rules.</p>
+<p><strong>What Rerak Gives.</strong> If turned, Rerak hands over:
+- A <strong>platinum key shaped like a skeleton</strong> (opens the Crypt Vault, 33b, and the exit door).
+- A <strong>plain iron key</strong> (opens the desk compartment in area 24 without triggering its trap).
+- <strong>The ledger. <span class="badge badge-gold">Comedy</span></strong> It's 600 years of deaths with notes. Sample entries to read aloud:
+  - <em>"Dunmore the Unready. Arch of Mist, uncounted. Came back blue. Tried again. Came back with three arms. Tried again."</em>
+  - <em>"Bill. Dehydration. Didn't even try. Respect, honestly."</em>
+  - <em>"The Lucky Seven (five). Two lost at the false entrance. Remaining five reached the crypt. Took the treasure. Left a sign. Got the treasure, technically."</em>
+  - <em>"Tallic the Bold. Pressed the button. Thirty-one times."</em></p>
+<p><strong>Rerak's Advice.</strong> Rerak can tell the party: the Shifting Corridor's key halves are with Gary and Bill (area 21); the throne's crown and scepter open the way (area 25); the scepter's gold knob opens the Valves of Mithral (area 29); the crypt door word is "die" in Draconic (area 32); and Acererak himself, not Rerak, now sits in the crypt with the Rod piece. "He came back when the world changed. He said Vecna's new world needed a proper host. He's been in a terrible mood."</p>
+<p><strong>If Rerak Is Killed.</strong> His dust holds both keys. His ledger survives. Any souls in his gems pass to Acererak.</p>
+<p>Rerak can't leave the tomb while the Rod piece is inside it. If the party takes the piece out, he's free (see "Next Steps").</p>
+<hr />
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">20. Huge Pit <span style="font-size:.75rem;color:var(--text2)">(was T16, Acid Pit Crossing)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Stairs past area 19 lead down to a corridor heading east.</p>
+<div class="card read-aloud">
+<p>A pit fills the passage from wall to wall, too wide to jump. Ten feet down, it holds a sluggish lake of green acid. A three-foot-wide stone bridge crosses it. Brass nozzles in the north and south walls hiss.</p>
+</div>
+<ul>
+<li><strong>Acid.</strong> A creature that falls in, or starts its turn in it, takes 21 (6d6) acid damage.</li>
+<li><strong>Gust Nozzles.</strong> Air blasts sweep the bridge. A creature that moves onto the bridge for the first time on a turn or starts its turn there, or a flyer that enters the space over the pit for the first time on a turn, must succeed on a DC 20 Dexterity saving throw or be pushed 5 feet north or south (random) and knocked prone. Over the edge means into the acid.</li>
+<li><strong>Spike Plate (XP).</strong> The last 5 feet of the bridge is a pressure plate. Stepping on it fires a volley of spikes up out of the acid at everyone on the bridge (+11 to hit, 11 (2d10) piercing plus 7 (2d6) acid). It fires every time it's pressed. A DC 20 Wisdom (Perception) check spots it, and a DC 20 Dexterity check with thieves' tools wedges it (fail by 5 or more and it <em>looks</em> wedged).</li>
+</ul>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">21. The Shifting Corridor <span style="font-size:.75rem;color:var(--text2)">(XP; Void Closets were T20)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The hallway ends at three doors. The east door has two keyholes, side by side. The north and south doors are plain.</p>
+</div>
+<ul>
+<li><strong>East door.</strong> Putting anything other than the right key in either keyhole deals 14 (4d6) lightning damage. The door needs the <strong>First Key</strong> to shift the corridor, and then the <strong>Second Key</strong> to open.</li>
+<li><strong>North door (first configuration).</strong> A room holding <strong>three gelatinous cubes</strong>, stacked like bricks to fill it floor to ceiling. One half of the First Key floats in the middle cube. <strong>Upgrade:</strong> the cubes are fused, so damage to one is shared by all three (they act on one initiative and engulf as a single 15-foot creature).</li>
+<li><strong>South door (first configuration): Gary.</strong> A small room with a zombie sitting on a stool, holding half a key.</li>
+</ul>
+<div class="card read-aloud">
+<p>"Oh! Hi! I'm Gary." He waves. Something falls off. "Sorry. That happens. Are you here for the key? You can have the key. Can I come with you?"</p>
+</div>
+<p><strong>Gary</strong> is a sentient, cheerful zombie (use the <strong>zombie</strong> stat block; he doesn't fight). He doesn't know why he's here or why he has half a key. He gives it away gladly and wants to join the party. He knows Bik-Bonk; they have a secret handshake. Gary has strong opinions about the tomb's design and shares them: "If I were a demilich, I'd just put my treasure in a bank. Under a fake name. 'Mister Rak.' Nobody would look."</p>
+<p><strong><span class="badge badge-gold">Comedy</span> Akilles.</strong> If Tovag already happened and Akilles became a zombie on the train, Gary picks up on it right away. "You're one of us! Kind of! A part-timer!" He asks Akilles for skin care tips.</p>
+<p><strong>Assembling the First Key.</strong> When the halves are pressed together, dark energy swirls around them, and somewhere far below, something wakes up. <strong>Acererak is now aware of the party.</strong> From this point on, he comments occasionally through <em>Magic Mouths</em> in the walls ("Gary, sit down." "That one's a mimic. Kidding. Or am I.").</p>
+<p><strong>Using the First Key.</strong> Turning the First Key in the east door makes the walls grumble, and the north and south doors now open onto different rooms:
+- <strong>North door (second configuration).</strong> An <strong>elder oblex</strong> holding half of the Second Key. It has absorbed Bill's memories and insists it is Bill. "I'm Bill. I'm an undead wizard. I'm extremely dangerous." <strong>Upgrade:</strong> it spawns oblex spawn each round (as its stat block allows) disguised as earlier party members.
+- <strong>South door (second configuration).</strong> A dried-out human corpse with the other half of the Second Key. This is <strong>Bill</strong>. He tricked Acererak into thinking he was an undead wizard so he could get close and betray him when Acererak rose to power. He was neither undead nor a wizard. Acererak assigned him to guard the key. He died of dehydration 200 years ago. His last note reads: <em>"Should have brought water. Should have brought a plan. —B."</em>
+- <strong>Void Closets (from T20).</strong> If anyone puts a <em>wrong</em> object in the keyholes after the walls have shifted, the north and south doors instead open onto pitch-black closets, each with an uncontrolled <strong>Sphere of Annihilation</strong> in the center (run as T20a–b; only truesight sees the sphere).</p>
+<p><strong>The Second Key</strong> opens the east door onto a short crossroads: north to area 22 (an optional wing with two of Laysa's treasures) and east to area 25.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">22. Vortex Bridge <span style="font-size:.75rem;color:var(--text2)">(was T22)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Run exactly as original T22: the bridge of school-of-magic tiles over a gravity vortex, the concealed hint (<em>"The vortex eats all magic, save for that from which it was born"</em>), the safe path on <strong>evocation (red)</strong> and <strong>transmutation (orange)</strong> tiles, and 36 (8d8) force damage with a teleport back to the south end for a wrong step. Flying speed is 0 in this room.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> One tile is labeled "divination" in a different hand. It's safe. Rerak added it after Bex the Wise (area 33's ghosts) cried for an hour.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">23. Library <span style="font-size:.75rem;color:var(--text2)">(was T19)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Run as original T19. Five skeletal-warrior statues (each a Medium <strong>stone golem</strong>) wake when anything is taken from the shelves and attack whoever took it, until the item is returned or the golem is destroyed.</p>
+<p><strong>Making It Hurt:</strong> Each golem that wakes knocks over a 20-foot shelf as part of its first move (DC 17 Dexterity saving throw for creatures in a 20-foot line, 22 (4d10) bludgeoning and restrained under books until freed with a DC 15 Strength check). The golems' Slow ability stacks nastily here. Use it.</p>
+<p><strong>Treasure</strong> (10-minute search): <em>Spell Scroll of Greater Restoration</em>, engraved copper sheets that work as a <strong><em>Manual of Bodily Health</em> (Laysa's treasure 4)</strong>, and a journal explaining that the crypt door's combination (area 32) is "die" in Draconic.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">24. Arcane Laboratory <span style="font-size:.75rem;color:var(--text2)">(was T23)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>Three tall glass cylinders line the back wall, each holding a decaying corpse half-buried in snow dusted with red powder. A bare wooden desk stands against the north wall.</p>
+</div>
+<p>Run as original T23 (DC 20 Arcana spots snow and powdered ruby as simulacrum components; DC 20 Investigation finds the desk's locked false bottom; Rerak's iron key opens it safely; otherwise the rune trap fires lightning, DC 15 Dexterity, 26 (4d12), <em>Dispel Magic</em> DC 17 disarms it).</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> The cylinders are labeled with brass plates: RERAK, RERAK II, and GERALD.</p>
+<p><strong>Upgrade (if the desk trap fires):</strong> the lightning cracks the cylinders, and the three failed simulacra stagger out: a <strong>boneclaw</strong> (Gerald, the one that worked too well) and two <strong>mummies</strong> (Rerak II, and the other Rerak II).</p>
+<p><strong>Treasure.</strong> A rose quartz <strong><em>Crystal Ball</em> (Laysa's treasure 5)</strong> and Acererak's notes. Ten minutes of reading reveals his contempt for his simulacra. He calls them "tools that learned to sulk" and finds their sentience "a joke I didn't intend but will keep telling." The notes repeat the "die" combination. <strong>Olaf's second flash</strong> is here (see "Olaf's Flashes").</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">25. Pillared Throne Room <span style="font-size:.75rem;color:var(--text2)">(was T14, Juggernaut Arena; XP)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Throne Room</strong>.)</em></p>
+<div class="card read-aloud">
+<p>An enormous chamber in pastel colors. A forest of massive columns in every hue holds up a ceiling thirty feet overhead, which is studded with spikes. At the far end stands a throne. In the middle of the room, a skeleton wearing a crown and holding a scepter turns to look at you. Two huge rolling constructs of granite grind between the columns. Heaps of old bones lie everywhere.</p>
+</div>
+<ul>
+<li><strong>Upwardly Mobile.</strong> Each pillar radiates transmutation. Any creature that touches one, on purpose or not, floats up uncontrollably (as <em>Levitate</em>) and bobs against the ceiling like a balloon. Hitting the ceiling deals 14 (4d6) piercing damage from the spikes, once per turn. <em>Dispel Magic</em> or <em>Remove Curse</em> on the creature ends it.</li>
+<li><strong>The Unkillable Skeleton (XP).</strong> Use the <strong>skeleton</strong> stat block, but it can't be reduced below 1 hit point by any means. It doesn't attack to hurt; it shoves (+6, push 5 feet) to knock characters into pillars. <strong>How to beat it:</strong> shove or knock it into one of the bone heaps. When it hits the bones of other skeletons, it stops being undead and scatters across the floor, dropping the crown and scepter.</li>
+<li><strong>Granite Juggernauts (from T14).</strong> Two <strong>granite juggernauts</strong> (original appendix A) roll between the pillars and attack intruders. They never hit a pillar. They fight until destroyed or until the control stone in area 26 is destroyed.</li>
+</ul>
+<p><strong>Making It Hurt</strong>
+- The juggernauts deliberately herd characters into pillars.
+- A character stuck on the ceiling can be "popped" back down only by the spell fixes above or by grabbing a falling bone heap. <strong><span class="badge badge-gold">Comedy</span></strong> Floating characters can be towed around by others like balloons. Let them.</p>
+<p><strong>Crown and Scepter.</strong>
+- <strong>Crown.</strong> Wearing it negates the pillars' levitation and lets the wearer see in this hall as if in daylight, but outside the hall the wearer is blind. Once it's on, the wearer knows it can only come off when touched by the scepter.
+- <strong>Scepter.</strong> One end is a gold knob, the other silver. Touching the <strong>gold knob</strong> to the crown removes it. Touching the <strong>silver end</strong> to the small silver crown inlaid in the throne's lower front panel (DC 15 Wisdom (Perception) to find) makes the throne sink and reveals a 5-foot passage south to area 27. Keep the scepter. The gold knob is the key to area 29.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">26. Throne Control Room <span style="font-size:.75rem;color:var(--text2)">(was T15)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Behind a hidden door in the throne room's east wall. Run as original T15: the 5-foot triangular runestone with a plum-sized diamond pulsing red (DC 17 Arcana deciphers it; AC 20, 100 hit points, immune to poison and psychic). Destroying it stops the juggernauts. The diamond is worth 5,000 gp.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">27. Drowned Stair Mirage <span style="font-size:.75rem;color:var(--text2)">(was T24)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The passage behind the throne descends a long stair. Partway down, run original T24: the walls vanish and the party is suddenly underwater in a dark ocean with no visible surface. Creatures that can't breathe water start suffocating. A DC 18 Intelligence (Investigation) check, or truesight, sees through it, and afterward the creature can breathe the water normally.</p>
+<p><strong>Making It Hurt:</strong> The mirage pulls from the party's memories. Along with the original <strong>giant shark</strong>, add a second <strong>giant shark</strong> and a mirage kraken tentacle with the old harpoon still in it (use the kraken's Tentacle attack, +17 to hit, once per round on initiative count 20, reach 30 feet, grapple DC 18). None of it can hurt anyone who has pierced the illusion.</p>
+<p><strong>Player Beat: Olaf.</strong> If Olaf hasn't had flash 2 yet, he has a version here: under the water, for a second, he sees a black tower lying on its side on the ocean floor.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">28. Wondrous Foyer</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The walls ahead are polished copper panels set between rare woods inlaid with ivory. The silver ceiling reflects and amplifies your light. The room widens to the south, where six gentle steps rise toward enormous doors. The steps, from nearest to farthest, are onyx, pink marble, lapis, black marble, yellow serpentine, and malachite.</p>
+</div>
+<p>It's beautiful and completely safe, except for one trapped false door on the west wall (area 12). Let the party be paranoid. <strong><span class="badge badge-gold">Comedy</span></strong> A tiny brass plaque on the bottom step reads: <em>"Please mind the step. All six."</em></p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">29. Valves of Mithral</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>At the top of the steps stand two doors of solid mithral, fourteen feet wide and twenty-eight feet tall. Where they meet, at about waist height, is a cup-shaped depression with a hole in its center.</p>
+</div>
+<p>The doors are 3 feet thick and immune to all spells and magic.</p>
+<ul>
+<li><strong>Wrong keys.</strong> The hole looks like it fits the Second Key. Inserting it deals 5 (1d10) lightning damage, and inserting the First Key deals double. <strong>Upgrade:</strong> 22 (4d10) and 44 (8d10).</li>
+<li><strong>True key.</strong> Inserting the scepter's <strong>gold knob</strong> makes the doors swing silently open, revealing area 30.</li>
+<li><strong>Silver end.</strong> Touching the scepter's <strong>silver end</strong> to the cup teleports the holder to area 3, naked, while all their nonliving gear goes to area 33. The crown and scepter reappear on the throne in area 25. <strong><span class="badge badge-gold">Comedy</span></strong> Their gear is waiting for them on Acererak's throne, neatly folded.</li>
+<li><strong>Blood Trap.</strong> Anyone who scratches or nicks the valves makes them weep blood. Every creature within 10 feet takes 22 (4d10) necrotic damage as the doors drink from them, and the scratch heals. The blood that's left pools in the cup. <strong>This blood matters in area 30.</strong></li>
+</ul>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">30. False Treasure Room <span style="font-size:.75rem;color:var(--text2)">(was T26's false treasures; XP)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The room is bare. Completely empty, except for a misty archway in the south wall and a sign propped against it.</p>
+</div>
+<p>The sign reads:</p>
+<div class="card read-aloud">
+<p><em>"APOLOGIES TO ANYONE WHO READS THIS. WE GOT THE TREASURE FIRST. — The Lucky Seven (Five)"</em></p>
+</div>
+<p>When anyone approaches the arch, its left base stone glows <strong>blue</strong>, its right base stone <strong>green</strong>, and the keystone, seven feet up, <strong>yellow</strong>. Walking through the mist teleports the walker to area 3.</p>
+<p><strong>The Real Sequence.</strong> The correct sequence is <strong>red, green, blue</strong>. There's no red stone. A character has to make one: smearing blood on the yellow keystone turns it red. (The floor message: "If shades of red stand for blood.") The valves' blood from area 29 works, or a volunteer's. Pressing red, green, blue in that order clears the mist and opens area 31.</p>
+<p><strong><span class="badge badge-gold">Comedy</span></strong> The Lucky Seven did get the treasure first. They're in area 33 with it. Forever.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">31. Phantasmal Crawlway <span style="font-size:.75rem;color:var(--text2)">(was T21)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>A low crawlway, pitch dark and full of eerie sounds. Run as original T21: magical darkness and sounds that can't be dispelled; DC 18 Wisdom save on entry or frightened while inside; a frightened creature takes 11 (2d10) psychic damage for each 5 feet it moves, then can repeat the save. Truesight shows an abandoned study with a dusty desk.</p>
+<p><strong>Upgrade:</strong> The fears are specific. Describe each character's personal fear in the dark (for Zephyr, the Raven Queen's displeasure; for Jimothy, his brother's voice; for Akilles, his father's crown; for Marianne, bounty hunters' footsteps; for Olaf, a voice that calls him by a name he doesn't remember having).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">32. Crypt Doors <span style="font-size:.75rem;color:var(--text2)">(was T25)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>The crawlway opens into a short hall ending at a massive double door carved with a river of screaming souls flowing through a ruined land. Instead of handles, the doors bear three concentric platinum rings carved with runes, around a leering skull.</p>
+</div>
+<p>Run as original T25. The rings carry the Draconic alphabet. Spelling <strong>"die"</strong> in Draconic unlocks the doors (the clue is in areas 23 and 24, Rerak knows it, and the floor message hints at it). Otherwise: DC 25 Dexterity (Sleight of Hand) with thieves' tools for 1 minute, or <em>Knock</em>. Opening the doors any way except the combination releases knockout gas from the skull: DC 20 Constitution saving throw or unconscious for 2d4 + 10 minutes (repeat the save when damaged).</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">33. Crypt of Acererak <span style="font-size:.75rem;color:var(--text2)">(was T26–T27)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Acererak</strong>.)</em></p>
+<div class="card read-aloud">
+<p>The vault beyond is vast and cold. Six stone pedestals stand near the walls, holding a blue scarf, a golden ring, a glittering scimitar, an ebony wand wrapped in feathers and bone, engraved copper sheets, and a rose-quartz crystal ball. Heaps of gold, gems, and jeweled weapons are piled across the floor, glittering in green light. Five translucent figures in adventuring gear stand among the treasure, looking embarrassed. At the center of the room, a black throne. On it, a pile of dust and a skull with jewels for eyes and teeth. Behind the throne, a platinum door.</p>
+</div>
+<p><strong>The Pedestals (from T26).</strong> The items on the pedestals are fakes of Laysa's treasures. A creature that touches one must succeed on a DC 15 Constitution saving throw or take 10 (3d6) necrotic damage and be stunned until the start of its next turn.</p>
+<p><strong>The Lucky Seven (Five). <span class="badge badge-gold">Comedy</span></strong> The five ghosts are Tallic the Bold, Morwen, Skad, Bex the Wise, and Little Otto (a halfling; his ghost is very small and very angry). They got the treasure first. Then Acererak got them. They're bound to serve him, and they're sorry about it. "Hi. So. We're going to have to possess you. Nothing personal. Love the boots."</p>
+<p><strong>Acererak Rises (XP).</strong> When anyone touches the treasure, attacks, or comes within 15 feet of the throne, Acererak begins to re-form:
+- <strong>Round 1:</strong> The dust lifts into a whirlwind.
+- <strong>Round 2:</strong> A skeleton forms inside it, robes knitting around the bones.
+- <strong>Round 3:</strong> <strong>Acererak</strong> stands, the <em>Staff of the Forgotten One</em> in hand, the <em>Talisman of the Sphere</em> at his throat, and a <em>Sphere of Annihilation</em> orbiting him. Roll initiative for him.</p>
+<p>During those two rounds, the party can act: grab treasure, run for the vault door, or prepare. <strong>This is the "grab and run" option from the XP version.</strong> Acererak is bound to this crypt for as long as the Rod piece is inside the tomb. If the party grabs the Rod piece from 33b and runs, he can follow them through the tomb (see "The Chase" below), but he can't cross the tomb's threshold.</p>
+<p>He opens with a short speech:</p>
+<div class="card read-aloud">
+<p>"Do you know how many heroes have stood exactly where you're standing? I do. I counted. Rerak counted too, and he wrote little jokes in the margins, which I'll be addressing with him later. The Whispering One has remade the world and kindly left me my house. I'm told you want to put it all back. That would be such a shame. You've been the best guests in centuries. Please. Stay."</p>
+</div>
+<p><strong>Olaf's third flash</strong> happens now (see "Olaf's Flashes").</p>
+<h4>The Fight</h4>
+<p><strong>Acererak</strong> uses his full stat block (CR 23): AC 21, 285 hit points, legendary resistance 3/day, 20th-level spellcasting including <em>Time Stop</em> and <em>Power Word Kill</em>, the <em>Talisman of the Sphere</em>, <em>Invoke Curse</em>, and Disrupt Life.</p>
+<p><strong>Tactics.</strong> He's been waiting centuries, so he enjoys himself. Round one is <em>Time Stop</em>, used to position the Sphere next to the party's strongest melee character, cast <em>Wall of Force</em> to split the party, and set up <em>Cloudkill</em>. He uses <em>Power Word Kill</em> on any character at 100 hit points or fewer, saving it for whoever drops below the line. <em>Invoke Curse</em> goes on the party's main healer. He <em>Counterspells</em> healing first. He talks constantly.</p>
+<p><strong>Making It Hurt</strong>
+- <strong>The Lucky Seven (Five).</strong> Five <strong>ghosts</strong>. They lead with Possession on the party's hardest hitters.
+- <strong>Two boneclaws</strong> unfold from the crypt's shadows on round 2.
+- <strong>Crypt Actions.</strong> On initiative count 20 (losing ties), choose one. Rerak built the tomb's traps, and they all answer here:
+  - <em>Echo of the Spears:</em> Up to four creatures are each attacked by a spear from the walls (+11 to hit, 9 (2d8) piercing and poisoned on a DC 18 Constitution failure).
+  - <em>Echo of the Ceiling:</em> A 20-foot square of ceiling slams down (DC 20 Dexterity, 55 (10d10) bludgeoning and prone, half on a success).
+  - <em>Echo of the Pits:</em> One creature's square becomes a covered pit (DC 15 Dexterity or fall 10 feet onto poisoned spikes, 2d10 piercing plus falling).
+  - <em>Echo of the Mist:</em> The crypt shifts into a mirage of an earlier room. Creatures without truesight can't see more than 30 feet until the next count 20.
+- <strong>No escape hatches.</strong> Planar trammels apply. <em>Banishment</em> and <em>Plane Shift</em> fail.</p>
+<p><strong>If Rerak Turned (payoff).</strong> If the party convinced Rerak to crush his soul gems, the freed souls are here as drifting gray light. Each round on initiative count 0, they swarm Acererak: he has disadvantage on his next saving throw, and one creature of the party's choice regains 4d10 hit points. If Rerak is alive and free, he arrives on round 4, says "I quit," and fights Acererak. He lasts about two rounds. He's happy.</p>
+<p><strong>When Acererak Falls.</strong> He crumbles to dust. His equipment drops: the <em>Staff of the Forgotten One</em>, the <em>Talisman of the Sphere</em>, and control of the <em>Sphere of Annihilation</em> goes to no one, so it drifts. Every soul trapped in the staff is released, including any party member who died in the tomb more than 24 hours ago. The ghosts of the Lucky Seven (Five) are freed too. They thank the party, apologize again about the possession, and fade away. Little Otto flips Acererak's dust off on his way out.</p>
+<p>His phylactery is elsewhere. He'll re-form in 1d10 days. <strong><span class="badge badge-gold">Comedy</span></strong> As he crumbles: "One d-ten days. Go on, roll it. I'll wait."</p>
+<p><strong>Treasure Note.</strong> The <em>Staff of the Forgotten One</em> is a cursed artifact-tier item (it hungers for souls). Let the party decide what to do with it, but remind them who made it.</p>
+<h4>The Chase (if they grab the Rod piece and run)</h4>
+<p>If the party grabs the Rod piece and flees instead of fighting, Acererak follows. He uses <em>Teleport</em> and <em>Dimension Door</em> inside each area (planar trammels still apply) and taunts them from every wall. Every room the party runs back through resets its trap as they arrive: Rerak's work, now Acererak's. Run it as a chase with one complication per area. At the tomb's exit, Acererak stops at the threshold and can't go farther. "Fine. FINE. Go. Enjoy your one-seventh." He's still there when they come back for anything.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">33b. Crypt Vault <span style="font-size:.75rem;color:var(--text2)">(was T27)</span></div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>The platinum door behind the throne is locked and warded. Only the platinum skeleton key (Rerak's) opens it. Any other attempt triggers the ward: DC 25 Dexterity saving throw, 28 (8d6) force damage on a failure or half on a success.</p>
+<div class="card read-aloud">
+<p>Coins and gems are strewn across the floor. On a pedestal at the center rests a piece of the Rod of Seven Parts, laid on a blue silk sash embroidered in gold thread.</p>
+</div>
+<p><strong>The Sixth Rod Piece.</strong> When a character holding the other pieces picks it up, the Rod's Netherese glyphs flare across all six pieces. For a moment, every mirage in the tomb flickers at once. <strong>Rod pieces: 6 of 7.</strong></p>
+<p><strong>Treasure.</strong> The <strong>blue silk sash is a <em>Robe of Stars</em> (Laysa's treasure 6)</strong>. Also: 479 sp, 342 gp, 179 pp; a jade game board with platinum pieces (7,500 gp); ruby earrings (500 gp); and three fire opals (1,000 gp each). <strong><span class="badge badge-gold">Comedy</span></strong> Inside the game board's box is a note from Bill: <em>"IOU one (1) betrayal."</em></p>
+<p><strong>Exit.</strong> A door in the vault's north wall, opened by the same platinum key, leads into a cave tunnel. It comes out on a black-sand beach about 1 mile south of the archaeologists' camp. It's night when they come out, whatever time it was when they went in. Arkhan is waiting.</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Part 4: Arkhan the Cruel</h3>
+<div class="collapsible">
+<div class="collapsible-header">Who He Is (canon)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p><strong>Arkhan the Cruel</strong> is a red dragonborn oathbreaker paladin and Tiamat's champion. He wields the <strong>Hand of Vecna</strong>, a withered dead hand that replaced his own left hand. He carries the axe <strong>Fane-Eater</strong> and wears <strong>obsidian flint dragon plate</strong>. His canon allies include <strong>Krull</strong>, a tortle priest of Tiamat; <strong>Torogar Steelfist</strong>, a minotaur; <strong>Chango</strong>, a manticore; <strong>Asojano</strong>, a chimera; and a retinue of <strong>white abishai</strong>. (He first appeared in <em>Baldur's Gate: Descent into Avernus</em>.)</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Why He's Here</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>In this reality, Vecna rules the multiverse, and Tiamat, chained in Avernus, chafes under him. Arkhan wants Rod pieces as leverage: enough of the Rod to bargain his Queen out from under Vecna's heel. The Hand of Vecna pulls him toward anything of Vecna's making and toward Vecna's old apprentice. He couldn't get through the tomb himself (Rerak's ledger has a note: <em>"Big red one. Turned back at the arrows. Smart."</em>), so he waited for someone more qualified to do it for him.</p>
+<p>This sets up Chapter 8: the seventh Rod piece is in the Red Belvedere, Tiamat's casino in Avernus. How the party handles Arkhan will color how Tiamat treats them there.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">The Beach</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<div class="card read-aloud">
+<p>You come out of the tunnel onto a black-sand beach. It's night. Rain is coming in sideways off the sea, and lightning shows the surf breaking white. Halfway down the beach, a fire burns under a rock overhang. A huge red dragonborn in black plate sits beside it, eating something off a stick. His left hand is gray and withered, and it's tapping, slowly, in your direction. "There it is," he says, standing. "Thank you for doing the hard part. I'll take the stick."</p>
+</div>
+<p>Arkhan offers one deal: hand over the sixth Rod piece and walk away. He doesn't expect them to take it. He's honestly curious who they are. He has heard of a group "breaking Vecna's toys."</p>
+<p><strong>Player Beat: Jimothy and Krull. <span class="badge badge-gold">Comedy</span></strong> Krull, the tortle priest of Tiamat, squints at Jimothy and lights up. "Timothy? No. You're not Timothy. You're the <em>other</em> one. Timothy owes me forty gold." He knows Jimothy's brother through the cult. Timothy is "a Hand now. Not <em>the</em> Hand, obviously. That's Arkhan's. A hand. In the organizational sense." This is a hook for the deferred Timothy storyline. Krull might pass along a message or a location if Jimothy keeps him talking (or spares him).</p>
+<p><strong>Player Beat: Olaf.</strong> The Hand of Vecna, still on Arkhan's wrist, turns toward Olaf and stays pointed at him for the whole fight, like a compass. Only Olaf (and an Insight DC 20) notices.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">The Fight</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p style="font-size:.82rem;color:var(--text2)"><em>(Initiative preset: <strong>💀 Arkhan</strong>.)</em></p>
+<p><strong>Enemies</strong>
+- <strong>Arkhan the Cruel</strong> (custom stat block below).
+- <strong>Krull</strong> (tortle priest of Tiamat): <strong>war priest</strong>.
+- <strong>Torogar Steelfist</strong> (minotaur): his official stat block if you have it, otherwise a <strong>minotaur</strong> with maximum hit points and the <strong>gladiator</strong>'s Parry reaction.
+- <strong>Chango</strong> (manticore): <strong>manticore</strong>.
+- <strong>Asojano</strong> (chimera): <strong>chimera</strong>.
+- <strong>Six white abishai.</strong></p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">Arkhan the Cruel (custom stat block)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p><em>Medium Humanoid (Dragonborn), Lawful Evil (Oathbreaker Paladin of Tiamat)</em></p>
+<p><strong>Armor Class</strong> 22 (obsidian flint dragon plate)
+<strong>Hit Points</strong> 312 (25d10 + 175)
+<strong>Speed</strong> 30 ft.</p>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>STR</th>
+<th>DEX</th>
+<th>CON</th>
+<th>INT</th>
+<th>WIS</th>
+<th>CHA</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>20 (+5)</td>
+<td>12 (+1)</td>
+<td>24 (+7)</td>
+<td>12 (+1)</td>
+<td>14 (+2)</td>
+<td>20 (+5)</td>
+</tr>
+</tbody>
+</table></div>
+<p><strong>Saving Throws</strong> Str +12, Con +14, Wis +9, Cha +12
+<strong>Skills</strong> Athletics +12, Intimidation +12, Religion +8
+<strong>Damage Resistances</strong> necrotic
+<strong>Damage Immunities</strong> fire
+<strong>Condition Immunities</strong> charmed, frightened
+<strong>Senses</strong> darkvision 60 ft., passive Perception 12
+<strong>Languages</strong> Common, Draconic, Infernal
+<strong>Challenge</strong> 21 (33,000 XP) · <strong>Proficiency Bonus</strong> +7</p>
+<p><strong>Traits</strong></p>
+<ul>
+<li><strong><em>Legendary Resistance (3/Day).</em></strong> If Arkhan fails a saving throw, he can choose to succeed instead.</li>
+<li><strong><em>Aura of Hate.</em></strong> Arkhan and every Fiend and Undead within 30 feet of him deal an extra 5 damage with melee weapon attacks. (His white abishai are Fiends. Plan accordingly.)</li>
+<li><strong><em>Hand of Vecna.</em></strong> Vecna's withered left hand is grafted to Arkhan's wrist. His melee weapon hits deal an extra 9 (2d8) cold damage (included below), and he can cast spells through it (see Spellcasting).</li>
+<li><strong><em>Chosen of Tiamat (1/Day).</em></strong> The first time Arkhan drops to 0 hit points, five draconic voices roar from his armor, one for each of Tiamat's heads. He drops to 1 hit point instead, his Chromatic Breath recharges, and he can take one extra legendary action before the end of the next creature's turn.</li>
+<li><strong><em>Obsidian Flint Dragon Plate.</em></strong> Arkhan can't be knocked prone or moved against his will while he's standing on the ground. The armor does nothing about lightning.</li>
+</ul>
+<p><strong>Actions</strong></p>
+<ul>
+<li><strong><em>Multiattack.</em></strong> Arkhan makes three Fane-Eater attacks, or two Fane-Eater attacks and one Withering Grasp.</li>
+<li><strong><em>Fane-Eater.</em></strong> <em>Melee Weapon Attack:</em> +12 to hit, reach 5 ft., one target. <em>Hit:</em> 18 (2d12 + 5) slashing damage plus 9 (2d8) cold damage plus 13 (3d8) necrotic damage, plus 5 from Aura of Hate. If the target is a cleric or paladin, or holds a holy symbol, it also has disadvantage on its next saving throw. (Fane-Eater was made for killing priests. Jimothy and Marianne should feel watched.)</li>
+<li><strong><em>Withering Grasp (Hand of Vecna).</em></strong> <em>Melee Spell Attack:</em> +12 to hit, reach 5 ft., one creature. <em>Hit:</em> 18 (4d8) cold damage, and the target must succeed on a DC 20 Constitution saving throw or be unable to regain hit points and have its speed halved until the end of Arkhan's next turn.</li>
+<li><strong><em>Chromatic Breath (Recharge 5–6).</em></strong> Arkhan exhales Tiamat's blessing in a 60-foot cone. He picks acid, cold, fire, lightning, or poison each time. Each creature in the cone makes a DC 21 Dexterity saving throw (Constitution for poison), taking 55 (10d10) damage of the chosen type on a failure, or half as much on a success.</li>
+<li><strong><em>Spellcasting (Hand of Vecna).</em></strong> Arkhan casts one of the following spells through the Hand, with no components (spell save DC 20). Each is 1/day: <em>Finger of Death</em>, <em>Slow</em>, <em>Teleport</em>.</li>
+</ul>
+<p><strong>Bonus Actions</strong></p>
+<ul>
+<li><strong><em>Command of the Dark Order.</em></strong> One ally within 60 feet that can hear Arkhan uses its reaction to move up to half its speed and make one weapon attack.</li>
+</ul>
+<p><strong>Reactions</strong></p>
+<ul>
+<li><strong><em>Spiteful Riposte.</em></strong> When a creature within 5 feet of Arkhan hits him with a melee attack, he makes one Fane-Eater attack against it.</li>
+</ul>
+<p><strong>Legendary Actions</strong></p>
+<p>Arkhan can take 3 legendary actions, choosing from the options below. He can use only one option at a time and only at the end of another creature's turn. He regains spent legendary actions at the start of his turn.</p>
+<ul>
+<li><strong><em>Axe.</em></strong> Arkhan makes one Fane-Eater attack.</li>
+<li><strong><em>Dread Stride (Costs 2 Actions).</em></strong> Arkhan moves up to his speed without provoking opportunity attacks. Each creature he passes within 5 feet of must succeed on a DC 20 Wisdom saving throw or be frightened of him until the end of its next turn.</li>
+<li><strong><em>The Hand Reaches (Costs 2 Actions).</em></strong> The Hand of Vecna's fingers unspool like dead roots, and Arkhan uses Withering Grasp with a reach of 30 feet. <strong><span class="badge badge-gold">Comedy</span></strong> After it snaps back, the Hand waves at Olaf.</li>
+<li><strong><em>Queen's Roar (Costs 3 Actions).</em></strong> Arkhan rolls to recharge Chromatic Breath.</li>
+</ul>
+<p><strong>Tactics.</strong> Arkhan opens with Chromatic Breath on the biggest cluster, then uses Dread Stride to get to the party's healer. Fane-Eater goes after clerics and paladins first. He saves <em>Finger of Death</em> for whoever kills one of his crew. Below 100 hit points, if he holds the Rod piece, he casts <em>Teleport</em> to leave. Without it, he fights to the end for Tiamat, and Chosen of Tiamat gives him one last surge.</p>
+<p><strong>Krull's Extra.</strong> Krull uses the <strong>war priest</strong> stat block. Once per fight, as a reaction when Arkhan takes damage, Krull can halve it by shouting a prayer to Tiamat. He's very loud about it.</p>
+<p><strong>Making It Hurt</strong>
+- <strong>The storm.</strong> Heavy rain lightly obscures everything beyond 30 feet. On initiative count 20 each round, lightning strikes the creature wearing the most metal armor within 120 feet of the water (Arkhan or Zephyr, most likely): DC 16 Dexterity saving throw, 27 (6d8) lightning damage, half on a success. Arkhan's black plate makes him the usual target, and he hates this.
+- <strong>The tide.</strong> The waterline creeps 10 feet up the beach each round. Wet sand is difficult terrain, and creatures in the surf at the start of their turn must succeed on a DC 15 Strength saving throw or be dragged 15 feet seaward.
+- <strong>The abishai fly.</strong> They harass anyone on the ground and try to grapple characters, fly them out over the water, and drop them.
+- <strong>Escape plan.</strong> If Arkhan drops below 100 hit points and has the Rod piece, he uses the Hand to cast <em>Teleport</em>. If he doesn't have it, he fights to the death for Tiamat.
+- <strong>The kraken returns. <span class="badge badge-gold">Comedy</span></strong> If the party drove the kraken off in Part 1 without killing it, it comes back on round 3. It doesn't take sides. It attacks whoever is loudest, which is usually Chango. It eats Chango. Krull mourns him for exactly one turn.</p>
+</div></div>
+</div>
+
+<div class="collapsible">
+<div class="collapsible-header">The Hand of Vecna</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>When Arkhan dies, the Hand of Vecna falls loose from his wrist. It is the <strong>Hand of Vecna</strong> artifact from the <em>Dungeon Master's Guide</em>.</p>
+<p>Things the party should know before anyone gets ideas:
+- <strong>Attuning requires cutting off your own left hand</strong> and pressing the Hand to the stump.
+- <strong>Vecna feels it</strong> when someone attunes to his Hand, and it would make the attuned character easier for him to find. (He has a lot of attention to spare right now.)
+- <strong>Destroying it</strong> is tied to the <strong>Sword of Kas</strong> in the DMG lore, which is a big hook for the Kas thread.
+- <strong>Olaf.</strong> The Hand keeps turning toward Olaf. If Olaf picks it up, it gently holds his hand back.</p>
+<p>Options at the table: carry it to the Wizards Three (Mordenkainen will be <em>thrilled</em> and also terrified), lock it away, or hold it as a bargaining chip for Tiamat in Chapter 8. If a player wants to attune to it, let them, with every consequence the DMG lists.</p>
+<hr />
+</div></div>
+</div>
+
+<h3>Next Steps</h3>
+<div class="card">
+<p><strong>Laysa.</strong> The party can walk back to camp along the beach. Laysa celebrates and pays five 500 gp gems for each treasure returned. If all six come back, she also gives the party her old pirate captain's compass, which points toward whatever the holder has most recently lost.
+- <strong>Rerak.</strong> If Rerak was turned and the Rod piece is out of the tomb, he's free. He offers to help Laysa's crew excavate the tomb safely ("I know where everything is. I built half of it. Out of spite, mostly."). The archaeologists are nervous but accept. He won't go to Sigil; he worries the magic holding him together won't survive the trip. He keeps the ledger and starts a new page titled "Visitors (Living)."
+- <strong>Gary.</strong> The party decides Gary's fate. If they don't take him, Laysa's crew adopts him as a camp mascot. Pell (the guy with the shovel) and Gary become best friends.
+- <strong>Bik-Bonk</strong> stays bound to his room. Rerak promises to visit with new riddles.
+- <strong>Acererak</strong> re-forms in 1d10 days. He'll remember them. Record this on the dashboard as an open thread.
+- <strong>Tiamat.</strong> If Arkhan died, Tiamat knows. Her greeting in Chapter 8 will be colder. If the party spared Krull, he carries the story back to her, and it might not be all bad.
+- <strong>Level up to 18th.</strong>
+- <strong>Rod pieces: 6 of 7. Obelisks: 3 of 5</strong> (with Tovag).
+- <strong>Return to Sigil</strong> through the lagoon doorway. With the sixth piece attuned, the Sanctum portal can now find the seventh: Avernus, and the Red Belvedere.</p></div>
+<h3>Appendix A: Flesh Warping (XP / Tomb of Horrors)</h3>
+<div class="card">
+<p>Roll d100 when a creature passes through a clouded Arch of Mist (area 5), the south arch in area 10, or the chapel archway (area 14). Effects last 1 hour.</p>
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>d100</th>
+<th>Effect</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>01–05</td>
+<td>Hair, eyes, and skin turn blue, red, yellow, or patterned.</td>
+</tr>
+<tr>
+<td>06–10</td>
+<td>Eyes push out on the end of stalks.</td>
+</tr>
+<tr>
+<td>11–15</td>
+<td>Hands grow claws usable as daggers.</td>
+</tr>
+<tr>
+<td>16–20</td>
+<td>One leg grows longer than the other (speed −10 ft).</td>
+</tr>
+<tr>
+<td>21–25</td>
+<td>Eyes become beacons (15-ft cone of dim light when open).</td>
+</tr>
+<tr>
+<td>26–30</td>
+<td>Wings sprout (fly 30 ft).</td>
+</tr>
+<tr>
+<td>31–35</td>
+<td>Ears tear free and scurry away (deafened).</td>
+</tr>
+<tr>
+<td>36–40</td>
+<td>Two teeth become tusks.</td>
+</tr>
+<tr>
+<td>41–45</td>
+<td>Skin becomes scabby (+1 AC, −2 Cha, minimum 1).</td>
+</tr>
+<tr>
+<td>46–50</td>
+<td>Arms and legs switch places (can only crawl).</td>
+</tr>
+<tr>
+<td>51–55</td>
+<td>Arms become tentacles with fingers (+5 ft reach).</td>
+</tr>
+<tr>
+<td>56–60</td>
+<td>Legs grow long and springy (speed +10 ft).</td>
+</tr>
+<tr>
+<td>61–65</td>
+<td>Grows a whiplike tail (usable as a whip).</td>
+</tr>
+<tr>
+<td>66–70</td>
+<td>Eyes turn black (darkvision 120 ft).</td>
+</tr>
+<tr>
+<td>71–75</td>
+<td>Swells to triple weight.</td>
+</tr>
+<tr>
+<td>76–80</td>
+<td>Becomes thin and skeletal, half weight.</td>
+</tr>
+<tr>
+<td>81–85</td>
+<td>Head doubles in size.</td>
+</tr>
+<tr>
+<td>86–90</td>
+<td>Ears become wings (fly 5 ft).</td>
+</tr>
+<tr>
+<td>91–95</td>
+<td>Body becomes brittle (vulnerable to bludgeoning, piercing, slashing).</td>
+</tr>
+<tr>
+<td>96–00</td>
+<td>Grows a second head (advantage on saves vs. charmed, frightened, stunned).</td>
+</tr>
+</tbody>
+</table></div></div>
+<h3>Appendix B: Creature Checklist</h3>
+<div class="card">
+<div style="overflow-x:auto"><table class="bible-table">
+<thead>
+<tr>
+<th>Encounter</th>
+<th>Creatures</th>
+<th>Source</th>
+</tr>
+</thead>
+<tbody>
+<tr>
+<td>Kraken Attack</td>
+<td>kraken (472 HP), 2 kraken priests, 8 sahuagin, sahuagin baron, 15 commoners</td>
+<td>MM; kraken priest: VGtM/MPMM</td>
+</tr>
+<tr>
+<td>Moss-Covered Monolith</td>
+<td>nalfeshnee ("the Footnote"), 6 gargoyles</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 13 (on failed riddles)</td>
+<td>6+ swarms of poisonous snakes</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 14 (lead chest)</td>
+<td>death knight, 4 wights</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 18</td>
+<td>marilith (Construct), 4 spirit nagas (Constructs)</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 19</td>
+<td>Rerak (false lich), 4 phase spiders, 4 swarms of insects (spiders)</td>
+<td>EoR app. A; MM</td>
+</tr>
+<tr>
+<td>Area 21</td>
+<td>3 gelatinous cubes (fused); elder oblex; Gary (zombie, friendly)</td>
+<td>MM; MToF/MPMM</td>
+</tr>
+<tr>
+<td>Area 23</td>
+<td>5 stone golems (Medium)</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 24 (if trap fires)</td>
+<td>boneclaw, 2 mummies</td>
+<td>MToF/MPMM; MM</td>
+</tr>
+<tr>
+<td>Area 25</td>
+<td>unkillable skeleton, 2 granite juggernauts</td>
+<td>MM; EoR app. A</td>
+</tr>
+<tr>
+<td>Area 27</td>
+<td>2 giant sharks, mirage tentacle</td>
+<td>MM</td>
+</tr>
+<tr>
+<td>Area 33</td>
+<td>Acererak, 5 ghosts, 2 boneclaws</td>
+<td>ToA / your Acererak PDF; MM; MPMM</td>
+</tr>
+<tr>
+<td>Beach</td>
+<td>Arkhan the Cruel (custom, in Part 4), war priest (Krull), Torogar Steelfist (or minotaur), manticore (Chango), chimera (Asojano), 6 white abishai, kraken (optional)</td>
+<td>DiA; MM; MPMM</td>
+</tr>
+</tbody>
+</table></div></div>
+</div>
+
 <!-- ==================== WATERDEEP ==================== -->
 <div class="page" id="page-waterdeep">
 <h2>Waterdeep <span style="font-size:.8rem;color:var(--text2)">(Doomed Sword Coast)</span></h2>
@@ -2618,6 +3997,7 @@ Ex-thief turned demon hunter. <strong>Sacrificed his own life to free the Lady o
 <li>Stands <strong>outside</strong> Acererak’s Tomb of Horrors on Oerth, carved with Acererak’s warning, rewritten as a taunt that hints at the Rod piece and the trapped souls.</li>
 <li>Vision: jungle under red skies; drums and weeping.</li>
 <li>No secret is tied to this obelisk.</li>
+<li>Guardian: <strong>the Footnote</strong> (a nalfeshnee Acererak left in the stone) and six gargoyles; attunement takes 3 rounds of holding the connection. <em>Full prep on the 💀 Tomb of Horrors tab.</em></li>
 </ul>
 </div>
 <div class="card">
@@ -3034,6 +4414,56 @@ Ex-thief turned demon hunter. <strong>Sacrificed his own life to free the Lady o
 <div class="collapsible-header">📜 Vocar the Younger — Cult of Vecna leader, Tor Gorak (T1b)</div>
 <div class="collapsible-body"><div class="collapsible-body-inner">
 <p>Great-great-grandson of Vocar the Obedient. Nervous, earnest; eight cultists, waiting 750 years. Pamphlets: <em>VECNA RETURNS: ANY DAY NOW.</em> His cult offers Olaf the secret handshake. Folds instantly if threatened and warns that the Cairn Warden "eats the dead."</p>
+</div></div>
+</div>
+
+<h3>💀 Tomb of Horrors NPCs (Oerth)</h3>
+<div class="collapsible">
+<div class="collapsible-header">🧭 Laysa Matulin — pirate-turned-archaeologist</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Leads the dig on the Isle of Serpents. Wants six ancestral treasures back; pays five 500 gp gems per treasure. Saw Arkhan two days earlier. Assassin stat block.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">✨ Talo Yieria &amp; Vogren Starcloak — priests of Celestian</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Married elf and orc healers. Teach reciprocity with the island's spirits (pays off at area 18). Vogren bet low on how many of the party come back.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">📚 Marian Xavere — camp mage 🔒</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Trap and artifact obsessive. Lends a <em>Lantern of Revealing</em>; reluctant to lend her <em>Gem of Seeing</em> (DC 18). <strong>Marian's Secret</strong>: she once admired Acererak and nearly studied necromancy. Her fresco triggers Olaf's first flash.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">🪦 Rerak — false lich, Acererak's simulacrum 🔒</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Resets the traps every 8 hours and keeps a ledger of every death, with notes. Holds the souls of the tomb's dead in his gem eyes for 24 hours. <strong>Rerak's Secret</strong>: he never wanted to serve Acererak. Can be turned in area 19.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">💀 Bik-Bonk — riddling goblin skeleton (area 13)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Bound to his room. Riddles; failure brings snakes.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">🧟 Gary — friendly zombie (area 21)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Holds half a key and doesn't find that strange. <strong>His fate is up to the party.</strong></p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">☠️ Acererak — archlich (area 33)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Bound to his crypt while the Rod piece is inside. Full stat block (CR 23). Re-forms in 1d10 days if destroyed. Sends Olaf a private <em>Message</em>.</p>
+</div></div>
+</div>
+<div class="collapsible">
+<div class="collapsible-header">🐉 Arkhan the Cruel — Tiamat's champion (beach)</div>
+<div class="collapsible-body"><div class="collapsible-body-inner">
+<p>Red dragonborn oathbreaker paladin with the <strong>Hand of Vecna</strong>, the axe Fane-Eater, and obsidian flint dragon plate. Wants Rod pieces as leverage to free Tiamat from Vecna. Allies: Krull (tortle priest; knows Timothy), Torogar Steelfist, Chango, Asojano, six white abishai.</p>
 </div></div>
 </div>
 
@@ -3585,7 +5015,7 @@ Ex-thief turned demon hunter. <strong>Sacrificed his own life to free the Lady o
 </div>
 
 <div class="card" style="border:1px dashed var(--gold);opacity:.8">
-<h4><span class="badge badge-upcoming">UPCOMING</span> Tomb of Horrors — Oerth</h4>
+<h4><span class="badge badge-upcoming">UPCOMING</span> Tomb of Horrors — Oerth <span style="font-size:.8rem;color:var(--text2)">(prep on 💀 Tomb of Horrors tab)</span></h4>
 <p><strong>Rod Piece #6.</strong> Acererak's tomb on Oerth, scaled for level 17. Chapter 7's framing with the classic Tomb of Horrors rooms; Rerak (Acererak's simulacrum) and the full Acererak. The <strong>Moss-Covered Monolith</strong> stands outside, carved with Acererak's warning. <strong>Arkhan the Cruel</strong> and the <strong>Hand of Vecna</strong> are part of this arc.</p>
 </div>
 
@@ -3631,6 +5061,13 @@ Ex-thief turned demon hunter. <strong>Sacrificed his own life to free the Lady o
 <button onclick="loadPreset('tovag-cerrin')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">T2½ · Cerrin</button>
 <button onclick="loadPreset('tovag-corvath')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">T5 · Corvath</button>
 <button onclick="loadPreset('tovag')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">T6 · Cairn Warden</button>
+</div>
+<div style="display:flex;gap:6px;margin-bottom:12px;flex-wrap:wrap;align-items:center">
+<span style="font-size:.65rem;letter-spacing:.14em;text-transform:uppercase;color:var(--text2);font-weight:700;align-self:center;margin-right:2px">💀 Tomb</span>
+<button onclick="loadPreset('toh-kraken')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">Kraken</button>
+<button onclick="loadPreset('toh-monolith')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">Monolith</button>
+<button onclick="loadPreset('toh-acererak')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">Acererak (33)</button>
+<button onclick="loadPreset('toh-arkhan')" style="padding:4px 10px;background:rgba(212,168,67,.06);border:1px solid rgba(212,168,67,.2);color:var(--text2);border-radius:4px;cursor:pointer;font-size:.75rem">Arkhan (beach)</button>
 </div>
 <p style="font-size:.78rem;color:var(--text2);margin-bottom:12px">Each preset loads that fight's foes <em>plus the party</em>. Tap <strong>▸ Stat block</strong> on any foe for its numbers. Not listed = not a combat by design: the <strong>Magpie</strong> (H6) never rolls initiative, and <strong>Tib</strong> (H8) can't be killed.</p>
 <div id="init-list"></div>
@@ -3956,6 +5393,21 @@ const _SB_MYRMIDON='<strong>Fire Elemental Myrmidon</strong> (MPMM, CR 7) · AC 
 const _SB_BONECLAW='<strong>Boneclaw</strong> (MPMM, CR 12) · AC 16 · HP 150 · Two claws, <strong>15-ft reach</strong> (hits from the next car). Shadow Jump. Arrives round 2.';
 const _SB_TURRET='<strong>Malfunctioning Arcane Turret</strong> (hazard) · AC 18 · HP 30 · Init 20: random creature in the engine car, <strong>DC 19 DEX</strong>, 6d6 lightning, half on save. Disable DC 18 DEX (thieves\' tools).';
 const _SB_ARBITER='<strong>The Arbiter</strong> (homebrew) · cannot be destroyed · Each time a PC drops a Wight or Vampire Spawn, a Ghoul rises "to keep it fair." DC 18 Persuasion/Intimidation ends the match (Akilles has advantage).';
+const _SB_KRAKEN='<strong>Kraken</strong> (MM, CR 23) · AC 18 · <strong>HP 472</strong> (full; the harpoon is flavor) · Tentacles 30 ft reach, Fling, Lightning Storm (DC 23 DEX, 22 lightning). Legendary actions.';
+const _SB_KPRIEST='<strong>Kraken Priest</strong> (MPMM, CR 5) · AC 10 · HP 75 · Init count 10: grant the kraken 2d10+10 temp HP. Voice of the Kraken (DC 14 WIS frightened).';
+const _SB_SAHUAGIN='<strong>Sahuagin</strong> (MM) · AC 12 · HP 22 · Drags an archaeologist into the lagoon; it drowns at the end of the sahuagin\'s next turn unless rescued. Advantage in the deep surf from round 3.';
+const _SB_SBARON='<strong>Sahuagin Baron</strong> (MM, CR 5) · AC 16 · HP 76 · Three attacks (bite, claws or trident).';
+const _SB_FOOTNOTE='<strong>Nalfeshnee — "the Footnote"</strong> (MM, CR 13) · AC 18 · HP 184 · Horror Nimbus (DC 15 WIS) hits the <strong>attuning character first</strong>. Teleport. Bitter about guarding a limerick.';
+const _SB_GARGOYLE='<strong>Gargoyle</strong> (MM, CR 2) · AC 15 · HP 52 · Bite + claws. Looks like a statue until it moves.';
+const _SB_ACERERAK='<strong>Acererak</strong> (CR 23) · AC 21 · HP 285 · LR 3/day · 20th-level spells incl. <em>Time Stop</em>, <em>Power Word Kill</em> (≤100 HP), <em>Wall of Force</em>, <em>Counterspell</em> on healing first. Talisman of the Sphere, Invoke Curse, Disrupt Life. Crypt Actions on count 20 (spears, ceiling 10d10, pits, mist).';
+const _SB_LUCKY='<strong>Ghost</strong> (MM, CR 4) · AC 11 · HP 45 · <strong>Possession</strong> on the hardest hitters first. Tallic, Morwen, Skad, Bex the Wise, Little Otto.';
+const _SB_ARKHAN='<strong>Arkhan the Cruel</strong> (custom, CR 21) · AC 22 · HP 312 · LR 3/day · Aura of Hate (+5 melee for him and fiends/undead within 30 ft). Fane-Eater ×3 (+12; 18 slashing + 9 cold + 13 necrotic + 5). Withering Grasp (DC 20 CON, no healing). Chromatic Breath 60-ft cone, DC 21, 10d10. Hand of Vecna 1/day: Finger of Death, Slow, Teleport. Chosen of Tiamat: once drops to 1 HP instead of 0. <strong>Teleports out below 100 HP</strong> if he holds the Rod piece.';
+const _SB_KRULL='<strong>Krull</strong> — War Priest (VGtM/MPMM, CR 9) · AC 18 · HP 117 · Tortle priest of Tiamat; knows Timothy.';
+const _SB_TOROGAR='<strong>Torogar Steelfist</strong> — Minotaur, max HP, + Gladiator Parry · AC 14.';
+const _SB_CHANGO='<strong>Chango</strong> — Manticore (MM, CR 3) · AC 14 · HP 68 · Tail spikes 100/200 ft. The kraken eats him if it returns.';
+const _SB_ASOJANO='<strong>Asojano</strong> — Chimera (MM, CR 6) · AC 14 · HP 114 · Fire breath (DC 15 DEX, 31).';
+const _SB_ABISHAI='<strong>White Abishai</strong> (MPMM, CR 6) · AC 15 · HP 68 · Fly 40. Grapples PCs, flies them over the water, and drops them.';
+const _SB_REF='See the matching area on the 💀 Tomb of Horrors tab for numbers.';
 const _SB_GRAVECALLER='<strong>Ghast Gravecaller</strong> (MM 2024, CR 6) · AC 16 · HP 97 · <strong>Horrific Necrosis</strong> +7 at <strong>120 ft</strong> (15 necrotic + frightened). Paralyzing claw. Immune necrotic. Track individually — it snipes from across the battlefield and is why the party has to cross.';
 const _SB_NANNY='<strong>Annis Hag</strong> (MPMM, CR 6) · AC 17 · HP 90 · Bite +8 (15) + two Claws +8 (15). <strong>Crushing Hug</strong> +8 (9d6+5) + grapple, escape DC 15. Resists cold. <strong>Lullaby</strong> [homebrew, rech 5–6]: 20-ft radius, DC 16 WIS or incapacitated until end of next turn. <strong>Feeds on the room</strong>: one toy animates each of her turns — alternate Soldier and Doll-swarm. She attacks the songbird (AC 12, 5 HP) once a round. <strong>Refusal</strong>: DC 18 Persuasion unmakes her.';
 const _SB_SOLDIER='<strong>Animated Armor</strong> (MM 2024, CR 1) — the wind-up soldier · AC 18 · HP 33 · Two Slams +4 (5 each). Immune poison, psychic, charmed, frightened, paralyzed. Blindsight 60 ft.';
@@ -4055,6 +5507,62 @@ initList=[
 {name:'Specter 4 (round 3)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SPECTER},
 {name:'Specter 5 (round 3)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SPECTER},
 {name:'Specter 6 (round 3)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SPECTER},
+...pcs
+];
+}else if(type==='toh-kraken'){
+initList=[
+{name:'Kraken (full 472 HP)',init:0,hp:472,maxHp:472,ac:18,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_KRAKEN},
+{name:'Kraken Priest 1 (count 10: temp HP)',init:0,hp:75,maxHp:75,ac:10,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_KPRIEST},
+{name:'Kraken Priest 2 (count 10: temp HP)',init:0,hp:75,maxHp:75,ac:10,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_KPRIEST},
+{name:'Sahuagin Baron (round 2)',init:0,hp:76,maxHp:76,ac:16,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SBARON},
+{name:'Sahuagin 1 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 2 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 3 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 4 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 5 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 6 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 7 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+{name:'Sahuagin 8 (round 2)',init:0,hp:22,maxHp:22,ac:12,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_SAHUAGIN},
+...pcs
+];
+}else if(type==='toh-monolith'){
+initList=[
+{name:'The Footnote (Nalfeshnee)',init:0,hp:184,maxHp:184,ac:18,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_FOOTNOTE},
+{name:'Gargoyle 1',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+{name:'Gargoyle 2',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+{name:'Gargoyle 3',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+{name:'Gargoyle 4',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+{name:'Gargoyle 5',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+{name:'Gargoyle 6',init:0,hp:52,maxHp:52,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_GARGOYLE},
+...pcs
+];
+}else if(type==='toh-acererak'){
+initList=[
+{name:'ACERERAK (rises on round 3)',init:0,hp:285,maxHp:285,ac:21,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ACERERAK},
+{name:'Crypt Actions (count 20)',init:20,hp:0,maxHp:0,ac:0,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ACERERAK},
+{name:'Tallic the Bold (ghost)',init:0,hp:45,maxHp:45,ac:11,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_LUCKY},
+{name:'Morwen (ghost)',init:0,hp:45,maxHp:45,ac:11,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_LUCKY},
+{name:'Skad (ghost)',init:0,hp:45,maxHp:45,ac:11,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_LUCKY},
+{name:'Bex the Wise (ghost)',init:0,hp:45,maxHp:45,ac:11,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_LUCKY},
+{name:'Little Otto (ghost)',init:0,hp:45,maxHp:45,ac:11,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_LUCKY},
+{name:'Boneclaw 1 (round 2)',init:0,hp:150,maxHp:150,ac:16,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_BONECLAW},
+{name:'Boneclaw 2 (round 2)',init:0,hp:150,maxHp:150,ac:16,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_BONECLAW},
+...pcs
+];
+}else if(type==='toh-arkhan'){
+initList=[
+{name:'ARKHAN THE CRUEL',init:0,hp:312,maxHp:312,ac:22,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ARKHAN},
+{name:'Storm lightning (count 20)',init:20,hp:0,maxHp:0,ac:0,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ARKHAN},
+{name:'Krull (War Priest)',init:0,hp:117,maxHp:117,ac:18,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_KRULL},
+{name:'Torogar Steelfist (Minotaur, max HP)',init:0,hp:117,maxHp:117,ac:14,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_TOROGAR},
+{name:'Chango (Manticore)',init:0,hp:68,maxHp:68,ac:14,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_CHANGO},
+{name:'Asojano (Chimera)',init:0,hp:114,maxHp:114,ac:14,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ASOJANO},
+{name:'White Abishai 1',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
+{name:'White Abishai 2',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
+{name:'White Abishai 3',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
+{name:'White Abishai 4',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
+{name:'White Abishai 5',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
+{name:'White Abishai 6',init:0,hp:68,maxHp:68,ac:15,isPC:false,conditions:{},deathSuccess:0,deathFail:0,showStat:false,statBlock:_SB_ABISHAI},
 ...pcs
 ];
 }else if(type==='tovag'){
